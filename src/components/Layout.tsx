@@ -8,6 +8,7 @@ import CookieConsent from "./CookieConsent";
 const navLinks = [
   { to: "/", label: "Home" },
   { to: "/news", label: "News" },
+  { to: "/policy", label: "Policy" },
   { to: "/learn", label: "Learn" },
   { to: "/business", label: "Business" },
   { to: "/blog", label: "Blog" },

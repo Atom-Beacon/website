@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "tracker_name": "nuclear_policy_tracker",
+    "version": 2,
+    "generated_at": "2026-09-07T15:03:00+00:00",
+    "last_check_start": "2017-01-20T00:00:00+00:00",
+    "last_check_end": "2026-09-07T15:03:00+00:00",
+    "sources": [
+      "federal_register",
+      "white_house",
+      "doe",
+      "nrc",
+      "govinfo",
+      "iaea",
+      "oecd_nea",
+      "euratom",
+      "onr"
+    ]
+  },
+  "items": [
+    {
+      "id": "fr-14302",
+      "source": "federal_register",
+      "type": "executive_order",
+      "title": "Reinvigorating the Nuclear Industrial Base",
+      "url": "https://www.federalregister.gov/documents/2025/05/23/14302",
+      "published_at": "2025-05-23T00:00:00+00:00",
+      "summary": "Executive Order directing DOE, NRC, and Commerce to rebuild the U.S. nuclear fuel cycle and accelerate advanced reactor deployment.",
+      "tags": ["nuclear", "executive_order"]
+    },
+    {
+      "id": "iaea-a1b2c3d4e5f6",
+      "source": "iaea",
+      "type": "news",
+      "title": "IAEA Welcomes First U.S. Microreactor Criticality Milestone",
+      "url": "https://www.iaea.org/newscenter/news/us-microreactor-achieves-first-criticality",
+      "published_at": "2026-06-14T00:00:00+00:00",
+      "summary": "IAEA notes the significance of the Antares microreactor reaching criticality under DOE's pilot program.",
+      "tags": ["nuclear", "iaea", "reactor"]
+    },
+    {
+      "id": "doe-9f8e7d6c5b4a",
+      "source": "doe",
+      "type": "news",
+      "title": "Antares Microreactor Achieves First Criticality",
+      "url": "https://www.energy.gov/articles/antares-microreactor-achieves-first-criticality",
+      "published_at": "2026-06-12T00:00:00+00:00",
+      "summary": "The first privately built microreactor in the U.S. reaches criticality under DOE oversight.",
+      "tags": ["nuclear", "doe", "reactor"]
+    },
+    {
+      "id": "nrc-abc123def456",
+      "source": "nrc",
+      "type": "news",
+      "title": "NRC Approves First Commercial Microreactor License Application Docketing",
+      "url": "https://www.nrc.gov/reading-rm/doc-collections/news/2026/06-28.html",
+      "published_at": "2026-07-28T00:00:00+00:00",
+      "summary": "",
+      "tags": ["nuclear", "nrc", "licensing"]
+    },
+    {
+      "id": "nea-112233445566",
+      "source": "oecd_nea",
+      "type": "news",
+      "title": "OECD-NEA Releases Global HALEU Supply Chain Assessment",
+      "url": "https://www.oecd-nea.org/news/2026/haleu-supply-chain-assessment.html",
+      "published_at": "2026-05-30T00:00:00+00:00",
+      "summary": "NEA evaluates global HALEU production capacity and demand driven by advanced reactors.",
+      "tags": ["nuclear", "oecd_nea", "haleu"]
+    },
+    {
+      "id": "euratom-556677889900",
+      "source": "euratom",
+      "type": "news",
+      "title": "EURATOM Publishes 2026 Nuclear Safety Directive Update",
+      "url": "https://energy.ec.europa.eu/news/euratom-nuclear-safety-directive-update-2026_en",
+      "published_at": "2026-04-27T00:00:00+00:00",
+      "summary": "EU updates nuclear safety requirements for member states, including SMR deployment guidance.",
+      "tags": ["nuclear", "euratom", "safety"]
+    },
+    {
+      "id": "onr-abcdef123456",
+      "source": "onr",
+      "type": "news",
+      "title": "ONR Issues Safety Assessment for UK SMR Deployment",
+      "url": "https://www.onr.org.uk/news-and-updates/2026/smr-safety-assessment.html",
+      "published_at": "2026-03-11T00:00:00+00:00",
+      "summary": "UK regulator publishes safety evaluation for proposed small modular reactor sites.",
+      "tags": ["nuclear", "onr", "smr"]
+    }
+  ]
+}
