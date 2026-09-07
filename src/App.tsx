@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Layout from "@/components/Layout";
 import Index from "./pages/Index.tsx";
 import News from "./pages/News.tsx";
+import Policy from "./pages/Policy.tsx";
 import Learn from "./pages/Learn.tsx";
 import Blog from "./pages/Blog.tsx";
 import Business from "./pages/Business.tsx";
@@ -38,6 +39,7 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/news" element={<News />} />
+            <Route path="/policy" element={<Policy />} />
             <Route path="/learn" element={<Learn />} />
             <Route path="/learn/what-is-nuclear-energy" element={<WhatIsNuclearEnergy />} />
             <Route path="/learn/how-plants-work" element={<HowPlantsWork />} />
