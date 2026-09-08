@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "Nuclear Energy Reading List",
+    "generated_at": "2026-09-08T00:00:00+00:00",
+    "curator": "Atom Beacon"
+  },
+  "books": [
+    {
+      "rank": 1,
+      "title": "The Power to Save the World",
+      "subtitle": "The Truth About Nuclear Energy",
+      "authors": "Gwyneth Cravens",
+      "year": 2007,
+      "publisher": "Alfred A. Knopf",
+      "link": "",
+      "summary": "Cravens begins as a journalist skeptical of nuclear power and sets out to investigate whether the technology deserves its dangerous reputation. Along the way, she explores reactor safety, radiation, nuclear waste, accidents, energy demand, and climate change through conversations with scientists, engineers, and nuclear professionals. The book's greatest strength is that it approaches nuclear energy from the perspective of an intelligent outsider rather than an industry insider, making it particularly effective for readers who are curious about nuclear power but haven't yet formed a strong opinion.",
+      "why_read": "One of the best starting points for understanding the arguments surrounding nuclear energy without needing a technical background. It is especially valuable for readers coming from an environmental or climate perspective.",
+      "ratings": {
+        "nuclear_support": { "score": 9, "description": "Strongly supportive" },
+        "ease_of_reading": { "score": 9, "description": "Very accessible" },
+        "historical_importance": { "score": 9, "description": "Highly influential in popular nuclear-energy literature" }
+      },
+      "first_read": true,
+      "best_for": ["General readers", "Environmentalists", "Climate-conscious readers", "Nuclear newcomers"],
+      "what_youll_learn": ["Reactor safety", "Radiation", "Nuclear waste", "Energy policy", "Climate change", "Public perception", "Risk"],
+      "cross_references": ["Climate & Environment", "Radiation & Risk", "Nuclear Safety", "Nuclear Policy"]
+    },
+    {
+      "rank": 2,
+      "title": "The Making of the Atomic Bomb",
+      "subtitle": "",
+      "authors": "Richard Rhodes",
+      "year": 1986,
+      "publisher": "Simon & Schuster",
+      "link": "",
+      "summary": "Rhodes tells the story of how twentieth-century physics moved from the discovery of the atomic nucleus to the first chain reaction and, ultimately, to weapons. It is a sweeping narrative history that introduces the scientists, the laboratories, and the political pressures that shaped the atomic age. Although the focus is weapons rather than power plants, the book explains fission, criticality, and reactor physics with unusual clarity, and it provides the historical backdrop that still shapes how the public thinks about anything nuclear.",
+      "why_read": "The definitive history of the atomic age, and the single best explanation of where nuclear science came from and why it still carries so much cultural weight.",
+      "ratings": {
+        "nuclear_support": { "score": 6, "description": "Neutral and historical rather than advocacy" },
+        "ease_of_reading": { "score": 7, "description": "Long but beautifully written" },
+        "historical_importance": { "score": 10, "description": "Pulitzer Prize winner and the standard reference" }
+      },
+      "first_read": false,
+      "best_for": ["History readers", "Students", "Science enthusiasts"],
+      "what_youll_learn": ["Discovery of fission", "Chain reactions", "Manhattan Project", "Reactor physics origins", "Scientific ethics"],
+      "cross_references": ["Nuclear History", "Nuclear Science", "Nonproliferation"]
+    },
+    {
+      "rank": 3,
+      "title": "A Bright Future",
+      "subtitle": "How Some Countries Have Solved Climate Change and the Rest Can Follow",
+      "authors": "Joshua S. Goldstein and Staffan A. Qvist",
+      "year": 2019,
+      "publisher": "PublicAffairs",
+      "link": "",
+      "summary": "Goldstein and Qvist look at countries such as Sweden and France that decarbonized large portions of their electricity supply quickly, and ask what the rest of the world can learn from them. The book combines national case studies with straightforward explanations of grid reliability, build rates, and cost. It treats nuclear as one strong tool alongside hydro, wind, and solar, and it is refreshingly practical about how much energy modern societies actually need.",
+      "why_read": "Short, clear, and evidence-driven — the best book for readers who care most about how quickly clean energy can actually be built.",
+      "ratings": {
+        "nuclear_support": { "score": 9, "description": "Supportive within a broad clean-energy mix" },
+        "ease_of_reading": { "score": 10, "description": "Concise and plainly written" },
+        "historical_importance": { "score": 7, "description": "Widely cited in modern energy debates" }
+      },
+      "first_read": true,
+      "best_for": ["Climate-conscious readers", "Policy readers", "General readers"],
+      "what_youll_learn": ["Decarbonization case studies", "Grid reliability", "Build rates", "Energy costs", "Policy design"],
+      "cross_references": ["Climate & Environment", "Nuclear Policy", "Energy Economics"]
+    },
+    {
+      "rank": 4,
+      "title": "Nuclear 2.0",
+      "subtitle": "Why a Green Future Needs Nuclear Power",
+      "authors": "Mark Lynas",
+      "year": 2013,
+      "publisher": "UIT Cambridge",
+      "link": "",
+      "summary": "Lynas, a longtime environmental campaigner, walks readers through the numbers behind global energy demand and argues that hydro, wind, solar, and nuclear all need to grow together to meet it. The book is brief and data-heavy, leaning on projections of electricity demand and land use. Its value is in the arithmetic: it shows what scale really means when the world adds billions of people and enormous new electrical loads.",
+      "why_read": "A quick, numbers-first read that reframes the energy conversation around scale rather than slogans.",
+      "ratings": {
+        "nuclear_support": { "score": 9, "description": "Supportive, from an environmentalist perspective" },
+        "ease_of_reading": { "score": 9, "description": "Very short and direct" },
+        "historical_importance": { "score": 6, "description": "Notable marker of the pro-nuclear environmental shift" }
+      },
+      "first_read": false,
+      "best_for": ["Environmentalists", "General readers", "Debaters"],
+      "what_youll_learn": ["Energy demand growth", "Land use", "Emissions math", "Technology mix"],
+      "cross_references": ["Climate & Environment", "Energy Economics", "Nuclear Policy"]
+    },
+    {
+      "rank": 5,
+      "title": "Sustainable Energy — Without the Hot Air",
+      "subtitle": "",
+      "authors": "David J. C. MacKay",
+      "year": 2008,
+      "publisher": "UIT Cambridge",
+      "link": "",
+      "summary": "MacKay, a Cambridge physicist, set out to answer a simple question: do the numbers add up? He converts every energy source and every form of consumption into the same units and compares them side by side, from wind farms and solar panels to nuclear plants and gas heating. The tone is calm and non-partisan, and the whole book is a lesson in thinking quantitatively about energy rather than emotionally.",
+      "why_read": "The best training a general reader can get in evaluating any energy claim for themselves.",
+      "ratings": {
+        "nuclear_support": { "score": 7, "description": "Even-handed; treats nuclear as a serious option" },
+        "ease_of_reading": { "score": 8, "description": "Clear, with light arithmetic" },
+        "historical_importance": { "score": 9, "description": "A modern classic of energy literacy" }
+      },
+      "first_read": true,
+      "best_for": ["Students", "Engineers", "General readers", "Teachers"],
+      "what_youll_learn": ["Energy units", "Comparing sources", "Consumption math", "Land and resource needs", "Grid basics"],
+      "cross_references": ["Energy Economics", "Climate & Environment", "Nuclear Science"]
+    }
+  ]
+}
