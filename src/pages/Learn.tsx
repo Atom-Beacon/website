@@ -1,4 +1,4 @@
-import { Atom, Zap, Shield, Leaf, Factory, Recycle, ArrowRight } from "lucide-react";
+import { Atom, Zap, Shield, Leaf, Factory, Recycle, ArrowRight, BookOpen } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const topics = [
@@ -37,6 +37,12 @@ const topics = [
     title: "Nuclear Fuel and Waste",
     summary: "How uranium becomes fuel, how waste is managed, and why the volume is far smaller than most people think.",
     to: "/learn/fuel-and-waste",
+  },
+  {
+    icon: BookOpen,
+    title: "Nuclear Energy Book Guide",
+    summary: "A curated reading list with ratings for readability, historical importance, and where each book stands on nuclear energy.",
+    to: "/learn/books",
   },
 ];
 

@@ -26,6 +26,7 @@ import Safety from "./pages/learn/Safety.tsx";
 import Environment from "./pages/learn/Environment.tsx";
 import ReactorTypes from "./pages/learn/ReactorTypes.tsx";
 import FuelAndWaste from "./pages/learn/FuelAndWaste.tsx";
+import Books from "./pages/Books.tsx";
 
 const queryClient = new QueryClient();
 
@@ -47,6 +48,7 @@ const App = () => (
             <Route path="/learn/environment" element={<Environment />} />
             <Route path="/learn/reactor-types" element={<ReactorTypes />} />
             <Route path="/learn/fuel-and-waste" element={<FuelAndWaste />} />
+            <Route path="/learn/books" element={<Books />} />
             <Route path="/business" element={<Business />} />
             <Route path="/companies" element={<CompanyDirectory />} />
             <Route path="/companies/:slug" element={<CompanyProfile />} />
