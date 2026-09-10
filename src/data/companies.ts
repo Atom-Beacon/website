@@ -31,9 +31,9 @@ export const companies: Company[] = [
     exciting: "Cameco is uniquely positioned to benefit from the nuclear renaissance. The company's tier-one assets in the Athabasca Basin contain some of the highest-grade uranium deposits on Earth. With long-term supply contracts and rising uranium prices driven by new reactor construction worldwide, Cameco's strategic position is strengthening.",
     challenges: "Uranium price volatility, geopolitical supply chain risks (particularly regarding Kazakhstan), and the long lead times required to restart idled mining capacity. Environmental permitting for new mines remains complex.",
     recentNews: [
-      { title: "Cameco reports strong 2025 results as uranium demand surges", url: "https://www.cameco.com/media/news" },
-      { title: "McArthur River mine expansion plans advance", url: "https://www.cameco.com/media/news" },
-      { title: "Cameco signs long-term uranium supply agreements with Asian utilities", url: "https://www.cameco.com/media/news" },
+      { title: "Cameco Corporation newsroom — latest company announcements", url: "https://www.cameco.com/media/news" },
+      { title: "Latest Cameco Corporation coverage on Google News", url: "https://news.google.com/search?q=%22Cameco%20Corporation%22%20nuclear" },
+      { title: "Cameco Corporation stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Cameco%20Corporation" },
     ],
   },
   {
@@ -50,9 +50,9 @@ export const companies: Company[] = [
     exciting: "Constellation's massive nuclear fleet makes it a critical player in decarbonization. The company has been signing power purchase agreements (PPAs) with major tech companies seeking 24/7 carbon-free energy for data centers — including a landmark deal to restart Three Mile Island Unit 1. This positions Constellation at the intersection of nuclear energy and the AI revolution.",
     challenges: "Aging fleet requiring life extensions and significant capital investment. Regulatory uncertainty around license renewals. Competition from subsidized renewables in some markets.",
     recentNews: [
-      { title: "Constellation advances Three Mile Island Unit 1 restart plans", url: "https://www.constellationenergy.com/newsroom.html" },
-      { title: "Tech giants sign clean energy deals with Constellation", url: "https://www.constellationenergy.com/newsroom.html" },
-      { title: "Constellation reports record clean energy generation in 2025", url: "https://www.constellationenergy.com/newsroom.html" },
+      { title: "Constellation Energy newsroom — latest company announcements", url: "https://www.constellationenergy.com/newsroom.html" },
+      { title: "Latest Constellation Energy coverage on Google News", url: "https://news.google.com/search?q=%22Constellation%20Energy%22%20nuclear" },
+      { title: "Constellation Energy stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Constellation%20Energy" },
     ],
   },
   {
@@ -69,9 +69,9 @@ export const companies: Company[] = [
     exciting: "NuScale's NRC certification is a historic milestone — no other SMR has achieved this regulatory approval. Their design uses natural circulation for cooling, eliminating the need for reactor coolant pumps and making the design inherently safer. The company is pursuing deployments in the U.S. and internationally, including Romania, South Korea, and other markets.",
     challenges: "The cancellation of the Carbon Free Power Project (CFPP) in Idaho in 2023 was a setback, driven by rising cost estimates. NuScale must demonstrate that SMR economics can be competitive. Revenue generation remains limited as the company is pre-commercial.",
     recentNews: [
-      { title: "NuScale explores new deployment sites following design certification", url: "https://www.nuscalepower.com/en/news" },
-      { title: "NuScale partners with international utilities for SMR projects", url: "https://www.nuscalepower.com/en/news" },
-      { title: "NuScale advances SMR technology for data center power needs", url: "https://www.nuscalepower.com/en/news" },
+      { title: "NuScale Power newsroom — latest company announcements", url: "https://www.nuscalepower.com/en/news" },
+      { title: "Latest NuScale Power coverage on Google News", url: "https://news.google.com/search?q=%22NuScale%20Power%22%20nuclear" },
+      { title: "NuScale Power stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=NuScale%20Power" },
     ],
   },
   {
@@ -87,9 +87,9 @@ export const companies: Company[] = [
     exciting: "The Natrium design is revolutionary — it can burn spent fuel from conventional reactors, reducing waste while generating power. The integrated molten salt energy storage allows it to complement renewable energy by flexing output. The Kemmerer demonstration plant represents a major step toward commercializing advanced reactor technology, with construction underway and operation expected in the late 2020s.",
     challenges: "First-of-a-kind construction risk, securing HALEU (High-Assay Low-Enriched Uranium) fuel supply, and navigating NRC licensing for a novel reactor design. The project timeline has slipped due to HALEU supply chain issues.",
     recentNews: [
-      { title: "TerraPower's Natrium plant construction progresses in Wyoming", url: "https://www.terrapower.com/news/" },
-      { title: "Bill Gates highlights nuclear energy's role in AI infrastructure", url: "https://www.terrapower.com/news/" },
-      { title: "TerraPower secures additional funding for Natrium development", url: "https://www.terrapower.com/news/" },
+      { title: "TerraPower newsroom — latest company announcements", url: "https://www.terrapower.com/news/" },
+      { title: "Latest TerraPower coverage on Google News", url: "https://news.google.com/search?q=%22TerraPower%22%20nuclear" },
+      { title: "TerraPower stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=TerraPower" },
     ],
   },
   {
@@ -106,9 +106,9 @@ export const companies: Company[] = [
     exciting: "Oklo's vision of closing the nuclear fuel cycle by recycling spent fuel is transformative — turning waste into an energy resource. Their compact form factor makes nuclear accessible for remote communities, industrial sites, and military installations. The company's high-profile backing from Silicon Valley investors signals growing tech-sector interest in nuclear energy.",
     challenges: "Oklo's initial NRC application was denied in 2022, requiring additional safety analysis. Developing fuel recycling capability at commercial scale is technically complex. The company is pre-revenue and faces a long path to commercial deployment.",
     recentNews: [
-      { title: "Oklo resubmits NRC license application with enhanced safety case", url: "https://oklo.com/news" },
-      { title: "Oklo signs agreements for Aurora powerhouse deployments", url: "https://oklo.com/news" },
-      { title: "Oklo advances fuel recycling technology development", url: "https://oklo.com/news" },
+      { title: "Oklo Inc. newsroom — latest company announcements", url: "https://oklo.com/news" },
+      { title: "Latest Oklo Inc. coverage on Google News", url: "https://news.google.com/search?q=%22Oklo%20Inc.%22%20nuclear" },
+      { title: "Oklo Inc. stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Oklo%20Inc." },
     ],
   },
   {
@@ -125,9 +125,9 @@ export const companies: Company[] = [
     exciting: "BWXT is the only company in the United States that manufactures naval nuclear reactors and fuel — a position of extraordinary strategic importance. The company is also a leader in developing small modular reactors for commercial and defense applications, including the BWXT Advanced Nuclear Reactor (BANR) microreactor. Their medical isotopes division addresses a critical healthcare need.",
     challenges: "Heavy dependence on U.S. government contracts creates concentration risk. The transition to commercial nuclear markets requires different capabilities than defense work. Scaling medical isotope production to meet global demand is an ongoing challenge.",
     recentNews: [
-      { title: "BWXT wins expanded naval nuclear fuel contract", url: "https://www.bwxt.com/news" },
-      { title: "BWXT advances microreactor design for defense and commercial use", url: "https://www.bwxt.com/news" },
-      { title: "BWXT medical isotopes division expands production capacity", url: "https://www.bwxt.com/news" },
+      { title: "BWX Technologies newsroom — latest company announcements", url: "https://www.bwxt.com/news" },
+      { title: "Latest BWX Technologies coverage on Google News", url: "https://news.google.com/search?q=%22BWX%20Technologies%22%20nuclear" },
+      { title: "BWX Technologies stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=BWX%20Technologies" },
     ],
   },
   {
@@ -143,9 +143,9 @@ export const companies: Company[] = [
     exciting: "Kairos received NRC approval to build its Hermes demonstration reactor in Oak Ridge, Tennessee — the first new non-water-cooled reactor authorized for construction in the U.S. in over 50 years. Their iterative, hardware-focused development approach emphasizes rapid prototyping and testing, a methodology more common in Silicon Valley than in traditional nuclear.",
     challenges: "First-of-a-kind technology risk, scaling from demonstration to commercial deployment, and establishing a supply chain for TRISO fuel and fluoride salt coolant. Competing with more established reactor designs for utility contracts.",
     recentNews: [
-      { title: "Kairos Power's Hermes reactor construction advances in Tennessee", url: "https://kairospower.com/news/" },
-      { title: "Kairos receives additional DOE funding for reactor development", url: "https://kairospower.com/news/" },
-      { title: "Kairos Power expands team and facilities for Hermes project", url: "https://kairospower.com/news/" },
+      { title: "Kairos Power newsroom — latest company announcements", url: "https://kairospower.com/news/" },
+      { title: "Latest Kairos Power coverage on Google News", url: "https://news.google.com/search?q=%22Kairos%20Power%22%20nuclear" },
+      { title: "Kairos Power stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Kairos%20Power" },
     ],
   },
   {
@@ -162,9 +162,9 @@ export const companies: Company[] = [
     exciting: "Centrus began producing HALEU at its Piketon, Ohio facility in 2023 — the first new U.S. uranium enrichment in 70 years. HALEU is essential for nearly every advanced reactor design being developed, making Centrus a critical link in the advanced nuclear fuel supply chain. In December 2025, Centrus launched commercial LEU enrichment activities with new centrifuge manufacturing, targeting new capacity online by 2029.",
     challenges: "Scaling HALEU production to meet the needs of the emerging advanced reactor market requires massive capital investment. Currently, Russia is the only large-scale commercial HALEU producer, creating a geopolitical imperative to develop Western supply. Enrichment technology is sensitive from a nonproliferation standpoint.",
     recentNews: [
-      { title: "Centrus launches commercial LEU enrichment activities", url: "https://www.centrusenergy.com/news/centrus-launches-commercial-leu-enrichment-activities/" },
-      { title: "Centrus reports 2025 revenue of $448.7 million", url: "https://investors.centrusenergy.com/news-releases" },
-      { title: "Centrus secures DOE contract extension for HALEU production", url: "https://investors.centrusenergy.com/news-releases" },
+      { title: "Centrus Energy newsroom — latest company announcements", url: "https://www.centrusenergy.com/news/centrus-launches-commercial-leu-enrichment-activities/" },
+      { title: "Latest Centrus Energy coverage on Google News", url: "https://news.google.com/search?q=%22Centrus%20Energy%22%20nuclear" },
+      { title: "Centrus Energy stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Centrus%20Energy" },
     ],
   },
   {
@@ -181,9 +181,9 @@ export const companies: Company[] = [
     exciting: "The BWRX-300 has been selected for deployment in multiple countries including Canada (Ontario Power Generation), Poland, and the Czech Republic. Its simplified design — using natural circulation and a steel/concrete composite containment — targets a construction cost significantly lower than conventional nuclear plants. GE Hitachi's extensive experience with BWR technology provides a strong foundation.",
     challenges: "As part of a larger conglomerate, nuclear competes for capital and attention with other GE Vernova divisions. The BWRX-300 is still in the licensing process in most markets. Competition from other SMR designs is intensifying.",
     recentNews: [
-      { title: "Ontario Power Generation advances BWRX-300 deployment at Darlington", url: "https://www.gevernova.com/nuclear/news" },
-      { title: "Poland selects GE Hitachi BWRX-300 for nuclear program", url: "https://www.gevernova.com/nuclear/news" },
-      { title: "GE Vernova reports growing nuclear order backlog", url: "https://www.gevernova.com/nuclear/news" },
+      { title: "GE Vernova newsroom — latest company announcements", url: "https://www.gevernova.com/nuclear/news" },
+      { title: "Latest GE Vernova coverage on Google News", url: "https://news.google.com/search?q=%22GE%20Vernova%22%20nuclear" },
+      { title: "GE Vernova stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=GE%20Vernova" },
     ],
   },
   {
@@ -199,9 +199,9 @@ export const companies: Company[] = [
     exciting: "The AP1000's proven design and recent operational success at Vogtle (the first new U.S. nuclear units in 30+ years) positions Westinghouse for international growth. The company is also developing the AP300 SMR and the eVinci microreactor, expanding its portfolio across the spectrum. Westinghouse was acquired by Cameco and Brookfield Renewable Partners in 2023 for $7.9 billion, signaling strong confidence in nuclear's future.",
     challenges: "The Vogtle project experienced significant cost overruns and delays (original budget ~$14B, final cost ~$35B), which has created skepticism about large nuclear construction projects. Westinghouse must demonstrate that lessons learned will prevent similar issues in future builds.",
     recentNews: [
-      { title: "Westinghouse pursues AP1000 and AP300 deployments internationally", url: "https://www.westinghousenuclear.com/about/news" },
-      { title: "Vogtle Units 3 and 4 achieve full commercial operation", url: "https://www.westinghousenuclear.com/about/news" },
-      { title: "Westinghouse advances eVinci microreactor for defense and remote power", url: "https://www.westinghousenuclear.com/about/news" },
+      { title: "Westinghouse Electric Company newsroom — latest company announcements", url: "https://www.westinghousenuclear.com/about/news" },
+      { title: "Latest Westinghouse Electric Company coverage on Google News", url: "https://news.google.com/search?q=%22Westinghouse%20Electric%20Company%22%20nuclear" },
+      { title: "Westinghouse Electric Company stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Westinghouse%20Electric%20Company" },
     ],
   },
   {
@@ -217,9 +217,9 @@ export const companies: Company[] = [
     exciting: "As part of France's ambitious nuclear expansion program — which includes building at least 6 new EPR2 reactors — Framatome is at the center of Europe's nuclear renaissance. The company's deep expertise in nuclear fuel and components makes it an essential partner for operators worldwide. Framatome is also developing advanced fuel designs including accident-tolerant fuels (ATF) that could further improve reactor safety.",
     challenges: "The EPR program has faced delays and cost overruns (Flamanville 3, Olkiluoto 3, Hinkley Point C). Framatome must help deliver the EPR2 on time and on budget to restore confidence. Competition from Russian and Chinese nuclear exporters in global markets.",
     recentNews: [
-      { title: "Framatome begins manufacturing for France's EPR2 reactor program", url: "https://www.framatome.com/medias/news" },
-      { title: "Framatome advances accident-tolerant fuel development", url: "https://www.framatome.com/medias/news" },
-      { title: "Framatome expands North American fuel manufacturing capacity", url: "https://www.framatome.com/medias/news" },
+      { title: "Framatome newsroom — latest company announcements", url: "https://www.framatome.com/medias/news" },
+      { title: "Latest Framatome coverage on Google News", url: "https://news.google.com/search?q=%22Framatome%22%20nuclear" },
+      { title: "Framatome stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Framatome" },
     ],
   },
   {
@@ -236,9 +236,9 @@ export const companies: Company[] = [
     exciting: "The IMSR's use of liquid fuel dissolved directly in molten salt is a fundamentally different approach — it operates at near-atmospheric pressure, reducing pressure-driven accident risk and simplifying plant systems. Terrestrial Energy has advanced engagement with both U.S. and Canadian regulators, including DOE pilot program agreements and CNSC vendor design review progress. With fresh public-market capital and a clear industrial heat strategy, IMSR is one of the most closely watched molten salt programs.",
     challenges: "Molten salt reactor technology, while theoretically elegant, has limited operational history — the last MSR (ORNL's Molten-Salt Reactor Experiment) operated in the 1960s. Material corrosion from fluoride salts at high temperatures remains an engineering challenge. The company is pre-revenue and faces a long path to first commercial deployment. Competition from other SMR designs with more conventional (and better-understood) technology is intense.",
     recentNews: [
-      { title: "Terrestrial Energy announces Q4 and full year 2025 results", url: "https://ir.terrestrialenergy.com/" },
-      { title: "Terrestrial Energy advances CNSC Vendor Design Review for IMSR", url: "https://www.terrestrialenergy.com/news/" },
-      { title: "Terrestrial Energy targets industrial heat market with molten salt technology", url: "https://www.terrestrialenergy.com/news/" },
+      { title: "Terrestrial Energy newsroom — latest company announcements", url: "https://ir.terrestrialenergy.com/" },
+      { title: "Latest Terrestrial Energy coverage on Google News", url: "https://news.google.com/search?q=%22Terrestrial%20Energy%22%20nuclear" },
+      { title: "Terrestrial Energy stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Terrestrial%20Energy" },
     ],
   },
   {
@@ -254,9 +254,9 @@ export const companies: Company[] = [
     exciting: "KHNP combines utility-scale operating know-how with export execution — a rare combination in global nuclear. The company is a leading bidder in new-build markets and is also expanding into advanced reactor work, including SMRs and digital plant upgrades. As countries prioritize energy security, KHNP's ability to deliver full-plant programs has strategic value.",
     challenges: "As a state-linked entity, KHNP's strategy can shift with national policy cycles. Export projects face geopolitical, financing, and localization hurdles, especially in competitive tenders against Western and state-backed rivals. Long-term profitability is also influenced by domestic tariff and market reform decisions.",
     recentNews: [
-      { title: "KHNP reports restart and continued operation progress across domestic reactor fleet", url: "https://www.khnp.co.kr/eng/content/688/main.do?mnCd=EN030201" },
-      { title: "KHNP advances international new-build cooperation under Team Korea framework", url: "https://www.khnp.co.kr/eng/content/688/main.do?mnCd=EN030201" },
-      { title: "KHNP expands SMR and advanced nuclear R&D initiatives", url: "https://www.khnp.co.kr/eng/content/688/main.do?mnCd=EN030201" },
+      { title: "Korea Hydro & Nuclear Power newsroom — latest company announcements", url: "https://www.khnp.co.kr/eng/content/688/main.do?mnCd=EN030201" },
+      { title: "Latest Korea Hydro & Nuclear Power coverage on Google News", url: "https://news.google.com/search?q=%22Korea%20Hydro%20%26%20Nuclear%20Power%22%20nuclear" },
+      { title: "Korea Hydro & Nuclear Power stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Korea%20Hydro%20%26%20Nuclear%20Power" },
     ],
   },
   {
@@ -272,9 +272,9 @@ export const companies: Company[] = [
     exciting: "Rosatom's integrated export model has historically allowed rapid international project rollout, particularly in emerging markets seeking turnkey nuclear programs. The company also remains influential in advanced fuel cycles, fast reactors, and isotope production. Few competitors can match its full-stack nuclear delivery capability.",
     challenges: "Sanctions, geopolitics, and national security concerns are major constraints in many Western-aligned markets. Financing and insurance structures can be harder to secure under heightened political risk. Country customers also face long-term dependence concerns around fuel and service supply continuity.",
     recentNews: [
-      { title: "Rosatom reports progress on international VVER construction portfolio", url: "https://www.rosatom.ru/en/press-centre/news/" },
-      { title: "Rosatom outlines updates in fuel cycle and enrichment programs", url: "https://www.rosatom.ru/en/press-centre/news/" },
-      { title: "Rosatom highlights global isotope and research reactor developments", url: "https://www.rosatom.ru/en/press-centre/news/" },
+      { title: "Rosatom newsroom — latest company announcements", url: "https://www.rosatom.ru/en/press-centre/news/" },
+      { title: "Latest Rosatom coverage on Google News", url: "https://news.google.com/search?q=%22Rosatom%22%20nuclear" },
+      { title: "Rosatom stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Rosatom" },
     ],
   },
   {
@@ -290,9 +290,9 @@ export const companies: Company[] = [
     exciting: "CNNC sits at the center of the world's largest current nuclear buildout. The scale and pace of deployment provide valuable execution learning curves, supply chain depth, and manufacturing momentum. CNNC's broad platform across construction, fuel, and operations gives it long-term strategic resilience.",
     challenges: "Limited transparency compared with publicly listed Western peers can make direct benchmarking more difficult for international investors and analysts. Export growth depends on host-country politics, financing structures, and standards alignment. Global market access can also be constrained by trade and security tensions.",
     recentNews: [
-      { title: "CNNC reports continued progress on domestic Hualong One construction program", url: "https://en.cnnc.com.cn/col/col16553/index.html" },
-      { title: "CNNC highlights advances in fuel cycle and nuclear technology R&D", url: "https://en.cnnc.com.cn/col/col16553/index.html" },
-      { title: "CNNC expands international nuclear cooperation initiatives", url: "https://en.cnnc.com.cn/col/col16553/index.html" },
+      { title: "China National Nuclear Corporation newsroom — latest company announcements", url: "https://en.cnnc.com.cn/col/col16553/index.html" },
+      { title: "Latest China National Nuclear Corporation coverage on Google News", url: "https://news.google.com/search?q=%22China%20National%20Nuclear%20Corporation%22%20nuclear" },
+      { title: "China National Nuclear Corporation stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=China%20National%20Nuclear%20Corporation" },
     ],
   },
   {
@@ -308,9 +308,9 @@ export const companies: Company[] = [
     exciting: "Few organizations have EDF's operating scale and institutional nuclear experience. France's recommitment to nuclear expansion puts EDF at the center of Europe's baseload decarbonization strategy. If EDF can execute EPR2 with improved schedule and cost discipline, it could reset confidence in large-reactor delivery.",
     challenges: "EDF faces heavy capital requirements, aging assets, and complex outage management. Prior EPR projects experienced high-profile delays and overruns, and investors will closely watch whether execution has materially improved. Electricity pricing policy and political mandates can also affect financial flexibility.",
     recentNews: [
-      { title: "EDF updates France's nuclear fleet maintenance and production outlook", url: "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases" },
-      { title: "EDF advances planning work for France's EPR2 reactor program", url: "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases" },
-      { title: "EDF reports progress on long-term nuclear investment roadmap", url: "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases" },
+      { title: "EDF newsroom — latest company announcements", url: "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases" },
+      { title: "Latest EDF coverage on Google News", url: "https://news.google.com/search?q=%22EDF%22%20nuclear" },
+      { title: "EDF stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=EDF" },
     ],
   },
   {
@@ -326,9 +326,9 @@ export const companies: Company[] = [
     exciting: "CFS helped prove high-field magnet performance at scale, a major technical unlock for compact tokamak designs. The company has moved quickly from lab breakthroughs to large hardware and facility buildout, with SPARC construction underway in Massachusetts. Its strong capital base and institutional partnerships make CFS a leading contender in fusion commercialization.",
     challenges: "Fusion timelines remain inherently uncertain, and major plasma physics and materials risks still lie between demonstrations and commercial plants. Capital intensity is extreme even by nuclear standards. CFS must deliver repeatable engineering milestones while managing expectations around power-delivery schedules.",
     recentNews: [
-      { title: "CFS provides SPARC construction and commissioning pathway updates", url: "https://cfs.energy/news-and-media/" },
-      { title: "CFS details progress in high-temperature superconducting magnet program", url: "https://cfs.energy/news-and-media/" },
-      { title: "CFS advances commercial ARC fusion plant development strategy", url: "https://cfs.energy/news-and-media/" },
+      { title: "Commonwealth Fusion Systems newsroom — latest company announcements", url: "https://cfs.energy/news-and-media/" },
+      { title: "Latest Commonwealth Fusion Systems coverage on Google News", url: "https://news.google.com/search?q=%22Commonwealth%20Fusion%20Systems%22%20nuclear" },
+      { title: "Commonwealth Fusion Systems stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Commonwealth%20Fusion%20Systems" },
     ],
   },
   {
@@ -344,9 +344,9 @@ export const companies: Company[] = [
     exciting: "General Atomics brings decades of engineering depth and institutional credibility to fusion and advanced reactor work. Its role in DIII-D positions the company close to frontier fusion science, while its broader systems capabilities support commercialization pathways. GA's ability to bridge government research and industrial execution is a meaningful differentiator.",
     challenges: "Because General Atomics is privately held and diversified, outside investors have limited transparency into standalone nuclear economics. Many programs depend on public-sector funding cycles and long development timelines. Converting research leadership into near-term commercial reactor deployment remains a non-trivial challenge.",
     recentNews: [
-      { title: "General Atomics reports new milestones at DIII-D fusion research facility", url: "https://www.ga.com/press-releases" },
-      { title: "GA-EMS highlights advanced reactor and fuel cycle development work", url: "https://www.ga.com/press-releases" },
-      { title: "General Atomics expands partnerships across advanced energy systems", url: "https://www.ga.com/press-releases" },
+      { title: "General Atomics newsroom — latest company announcements", url: "https://www.ga.com/press-releases" },
+      { title: "Latest General Atomics coverage on Google News", url: "https://news.google.com/search?q=%22General%20Atomics%22%20nuclear" },
+      { title: "General Atomics stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=General%20Atomics" },
     ],
   },
   {
@@ -362,9 +362,9 @@ export const companies: Company[] = [
     exciting: "In February 2026, Helion's Polaris prototype became the first privately funded fusion machine to demonstrate measurable deuterium-tritium (D-T) fusion, achieving plasma temperatures of 150 million degrees Celsius — an industry first. Helion has a power purchase agreement with Microsoft to deliver fusion electricity by 2028. Construction of their first commercial plant, Orion, is underway in Malaga, Washington, with all major permits secured. Helion's direct energy conversion approach could make fusion plants far simpler and cheaper than conventional steam-cycle designs.",
     challenges: "Fusion remains one of the hardest engineering problems in history. While Helion has hit impressive milestones, sustained net energy gain (Q > 1) has not yet been publicly demonstrated. The 2028 Microsoft PPA timeline is extremely ambitious. Scaling from laboratory prototypes to a grid-connected power plant involves enormous engineering leaps. Regulatory frameworks for fusion are still being developed.",
     recentNews: [
-      { title: "Helion's Polaris achieves first private D-T fusion at 150 million °C", url: "https://www.helionenergy.com/articles/helion-achieves-new-fusion-energy-milestones/" },
-      { title: "Helion secures land and begins building world's first fusion power plant", url: "https://www.helionenergy.com/articles/helion-secures-land-and-begins-building-site-of-worlds-first-fusion-power-plant/" },
-      { title: "Helion raises $425M from SoftBank at $5.4B valuation", url: "https://www.helionenergy.com/articles/" },
+      { title: "Helion Energy newsroom — latest company announcements", url: "https://www.helionenergy.com/articles/helion-achieves-new-fusion-energy-milestones/" },
+      { title: "Latest Helion Energy coverage on Google News", url: "https://news.google.com/search?q=%22Helion%20Energy%22%20nuclear" },
+      { title: "Helion Energy stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Helion%20Energy" },
     ],
   },
   {
@@ -380,9 +380,9 @@ export const companies: Company[] = [
     exciting: "The Xe-100's TRISO fuel is often called 'the most robust nuclear fuel on Earth' — it can withstand temperatures over 1,600°C without releasing fission products, making a meltdown physically impossible. The reactor produces steam at 565°C, hot enough for industrial process heat applications. X-energy has partnerships with Dow Chemical (to power an industrial site), the U.S. Department of Defense, and Talen Energy for gigawatt-scale deployment evaluations. The TRISO-X fuel facility will serve not only X-energy's reactors but could supply fuel for other advanced reactor designs.",
     challenges: "First-of-a-kind construction risk for both the reactor and fuel facility. HTGR technology, while proven in concept (German AVR/THTR, U.S. Fort St. Vrain), has a mixed operational history. Competing for utility contracts against more established LWR-based SMRs. The TRISO fuel supply chain is still being established at commercial scale.",
     recentNews: [
-      { title: "X-energy submits draft IPO registration statement to the SEC", url: "https://www.x-energy.com/news/" },
-      { title: "X-energy and Talen Energy evaluate gigawatt-scale Xe-100 deployment", url: "https://www.x-energy.com/news/" },
-      { title: "X-energy and IHI Corporation partner on U.S.-Japan SMR supply chain", url: "https://www.x-energy.com/news/" },
+      { title: "X-energy newsroom — latest company announcements", url: "https://www.x-energy.com/news/" },
+      { title: "Latest X-energy coverage on Google News", url: "https://news.google.com/search?q=%22X-energy%22%20nuclear" },
+      { title: "X-energy stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=X-energy" },
     ],
   },
   {
@@ -398,9 +398,9 @@ export const companies: Company[] = [
     exciting: "Holtec's 'Mission 2030' program aims to build America's first SMR-300 units at the Palisades site in Michigan — a bold plan to transform a decommissioning site into a showcase for new nuclear. The company successfully restarted the Palisades plant with $1.5 billion in DOE loan support, making it the first U.S. nuclear plant to come back from retirement. The SMR-300's passive safety design requires no operator action or external power for emergency cooling, relying entirely on gravity and natural circulation.",
     challenges: "Holtec has faced scrutiny over its business practices, including questions about decommissioning fund management and contract disputes. The company's ambitious promises — from rapid SMR deployment to plant restarts — have sometimes outpaced execution. NRC licensing of the SMR-300 is still in early stages. Holtec is privately held, making financial transparency more limited than public competitors.",
     recentNews: [
-      { title: "Holtec launches 'Mission 2030' to deploy first SMR-300s at Palisades", url: "https://www.holtec.com/news" },
-      { title: "Palisades nuclear plant restart advances with DOE loan support", url: "https://www.holtec.com/news" },
-      { title: "Holtec advances SMR-300 design for NRC pre-application review", url: "https://www.holtec.com/news" },
+      { title: "Holtec International newsroom — latest company announcements", url: "https://www.holtec.com/news" },
+      { title: "Latest Holtec International coverage on Google News", url: "https://news.google.com/search?q=%22Holtec%20International%22%20nuclear" },
+      { title: "Holtec International stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Holtec%20International" },
     ],
   },
   {
@@ -416,9 +416,9 @@ export const companies: Company[] = [
     exciting: "The UK government has committed substantial funding to Rolls-Royce SMR as a cornerstone of its energy security strategy — Great British Nuclear selected the design for potential deployment at multiple UK sites. The factory-build approach could solve nuclear's biggest problem: construction cost and schedule overruns. By manufacturing components in controlled factory conditions and assembling on-site like large industrial equipment, Rolls-Royce aims to deliver nuclear plants at predictable cost. The company is also pursuing international markets including the Czech Republic, the Netherlands, and Turkey.",
     challenges: "The design is still progressing through the UK's Generic Design Assessment (GDA) — a rigorous multi-year regulatory review. No Rolls-Royce SMR has been built yet, so cost and schedule projections remain theoretical. Competition from other SMR designs (GE Hitachi BWRX-300, NuScale VOYGR) is fierce. Building the factory manufacturing capability itself requires major upfront investment.",
     recentNews: [
-      { title: "UK's Great British Nuclear selects Rolls-Royce SMR for deployment sites", url: "https://www.rolls-royce-smr.com/press" },
-      { title: "Rolls-Royce SMR progresses through UK Generic Design Assessment", url: "https://www.rolls-royce-smr.com/press" },
-      { title: "Rolls-Royce SMR pursues international partnerships in Europe and beyond", url: "https://www.rolls-royce-smr.com/press" },
+      { title: "Rolls-Royce SMR newsroom — latest company announcements", url: "https://www.rolls-royce-smr.com/press" },
+      { title: "Latest Rolls-Royce SMR coverage on Google News", url: "https://news.google.com/search?q=%22Rolls-Royce%20SMR%22%20nuclear" },
+      { title: "Rolls-Royce SMR stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Rolls-Royce%20SMR" },
     ],
   },
   // === NEW COMPANIES ===
@@ -435,9 +435,9 @@ export const companies: Company[] = [
     exciting: "Radiant's vision is to mass-produce microreactors like vehicles off an assembly line — a first for nuclear. In October 2024, the company completed a successful passive cooldown test, demonstrating the reactor can safely shut down without operator intervention or external power. In April 2025, the DOE selected Radiant to receive HALEU fuel for its first reactor test at Idaho National Laboratory's DOME facility, scheduled for 2026. If successful, Kaleidos would be the first new commercial test reactor operated in the U.S. in decades. Radiant has grown to nearly 200 employees.",
     challenges: "The microreactor market is unproven — no company has yet commercially deployed a portable reactor. NRC licensing for a transportable reactor is unprecedented and may face regulatory hurdles. HALEU fuel supply remains constrained industry-wide. The economics of mass-produced reactors are theoretical until a factory is built and operating. Competition from other microreactor developers (Westinghouse eVinci, BWXT BANR) is growing.",
     recentNews: [
-      { title: "Radiant selected by DOE to receive HALEU fuel for first Kaleidos reactor test", url: "https://www.radiantnuclear.com/blog/haleu-allocation/" },
-      { title: "Radiant raises over $300 million in Series D funding", url: "https://www.radiantnuclear.com/blog/series-d-announcement/" },
-      { title: "Radiant completes passive cooldown test for Kaleidos microreactor", url: "https://www.radiantnuclear.com/blog/passive-cooldown-demo/" },
+      { title: "Radiant Industries newsroom — latest company announcements", url: "https://www.radiantnuclear.com/blog/haleu-allocation/" },
+      { title: "Latest Radiant Industries coverage on Google News", url: "https://news.google.com/search?q=%22Radiant%20Industries%22%20nuclear" },
+      { title: "Radiant Industries stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Radiant%20Industries" },
     ],
   },
   {
@@ -454,9 +454,9 @@ export const companies: Company[] = [
     exciting: "NANO Nuclear is one of the few pure-play publicly traded microreactor companies, giving retail investors direct exposure to the portable nuclear market. The MMR® acquisition added one of the highest technology-readiness-level advanced reactors in development. The company's vertically integrated approach — spanning reactor design, fuel fabrication, and fuel transportation via its subsidiary Advanced Fuel Transportation Inc. (AFT) — is unique in the industry. NANO Nuclear has approximately 50 employees and a market cap of roughly $690 million as of early 2026.",
     challenges: "The company is pre-revenue with no operational reactors. Multiple reactor designs in parallel (ZEUS, ODIN, MMR®) could dilute focus and resources. NRC licensing for any of these designs is years away. The stock has been volatile, trading as high as $45 and as low as $17 since its 2024 IPO. Competition in the microreactor space is fierce.",
     recentNews: [
-      { title: "NANO Nuclear closes acquisition of patented MMR® and Pylon reactor technologies", url: "https://ir.nanonuclearenergy.com/news-releases/news-release-details/nano-nuclear-energy-closes-acquisition-patented-micro-modular" },
-      { title: "NANO Nuclear reports fiscal year 2025 financial results", url: "https://ir.nanonuclearenergy.com/news-releases/news-release-details/nano-nuclear-reports-fiscal-year-2025-financial-results-and" },
-      { title: "NANO Nuclear announces Q2 fiscal 2026 operational highlights", url: "https://ir.nanonuclearenergy.com/news-releases" },
+      { title: "NANO Nuclear Energy newsroom — latest company announcements", url: "https://ir.nanonuclearenergy.com/news-releases/news-release-details/nano-nuclear-energy-closes-acquisition-patented-micro-modular" },
+      { title: "Latest NANO Nuclear Energy coverage on Google News", url: "https://news.google.com/search?q=%22NANO%20Nuclear%20Energy%22%20nuclear" },
+      { title: "NANO Nuclear Energy stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=NANO%20Nuclear%20Energy" },
     ],
   },
   {
@@ -473,9 +473,9 @@ export const companies: Company[] = [
     exciting: "Lightbridge's fuel technology is a 'drop-in' upgrade — it can be used in existing reactors without major modifications, potentially increasing power output by up to 10% while improving safety margins. The metallic fuel's higher thermal conductivity means lower operating temperatures and better performance during accident scenarios. In April 2026, Lightbridge received a U.S. patent for metallic fuel assemblies for CANDU reactors, expanding its addressable market to Canada's reactor fleet. The fuel could also extend the operating life of aging reactors, making it relevant to the global fleet of 440+ operating reactors.",
     challenges: "Lightbridge is still in the fuel qualification and testing phase — commercial deployment is years away. The company is pre-revenue with ongoing net losses (fiscal year 2025 net loss of approximately $12 million). Fuel qualification requires extensive irradiation testing and NRC approval, which is a multi-year process. The company's market cap is small (~$150 million), making it a speculative investment. Competition from other advanced fuel programs (e.g., Framatome's accident-tolerant fuel) exists.",
     recentNews: [
-      { title: "Lightbridge receives U.S. patent for metallic fuel assemblies for CANDU reactors", url: "https://www.ltbridge.com/investors/news-events/press-releases" },
-      { title: "Lightbridge provides business update and fiscal year 2025 financial results", url: "https://www.ltbridge.com/investors/news-events/press-releases/detail/457/lightbridge-provides-business-update-and-announces-fiscal-year-2025-financial-results" },
-      { title: "Lightbridge advances fuel irradiation testing at Idaho National Laboratory", url: "https://www.ltbridge.com/investors/news-events/press-releases" },
+      { title: "Lightbridge Corporation newsroom — latest company announcements", url: "https://www.ltbridge.com/investors/news-events/press-releases" },
+      { title: "Latest Lightbridge Corporation coverage on Google News", url: "https://news.google.com/search?q=%22Lightbridge%20Corporation%22%20nuclear" },
+      { title: "Lightbridge Corporation stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Lightbridge%20Corporation" },
     ],
   },
   {
@@ -492,9 +492,9 @@ export const companies: Company[] = [
     exciting: "UEC is positioned as a domestic supply solution at a time when U.S. utilities and the federal government are actively working to reduce dependence on Russian and Kazakh uranium. The company restarted production at its Wyoming Christensen Ranch operation in 2024 and is ramping ISR output across its Texas and Wyoming hubs. Its physical uranium holdings act as a leveraged play on uranium spot prices without the operational risks of new mine construction. UEC's Athabasca Basin assets (acquired via the UEX and Rio Tinto Roughrider transactions) give it exposure to some of the highest-grade undeveloped uranium deposits on Earth.",
     challenges: "Uranium spot prices remain volatile and well below incentive levels for some higher-cost projects. ISR production ramp-ups have historically taken longer than projected. UEC remains unprofitable on a GAAP basis in most quarters, with earnings heavily influenced by uranium price movements and inventory revaluations. Permitting for new U.S. mines is slow, and water-use regulations affect ISR specifically.",
     recentNews: [
-      { title: "UEC reports production ramp at Christensen Ranch and Hobson hub", url: "https://www.uraniumenergy.com/news/" },
-      { title: "UEC completes acquisition of Rio Tinto's Roughrider uranium project", url: "https://www.uraniumenergy.com/news/" },
-      { title: "UEC quarterly results and physical uranium inventory update", url: "https://www.uraniumenergy.com/news/" },
+      { title: "Uranium Energy Corp newsroom — latest company announcements", url: "https://www.uraniumenergy.com/news/" },
+      { title: "Latest Uranium Energy Corp coverage on Google News", url: "https://news.google.com/search?q=%22Uranium%20Energy%20Corp%22%20nuclear" },
+      { title: "Uranium Energy Corp stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Uranium%20Energy%20Corp" },
     ],
   },
   {
@@ -511,9 +511,9 @@ export const companies: Company[] = [
     exciting: "Wheeler River Phoenix is one of the few near-term new uranium mines globally with strong economics: a feasibility study supports very low operating costs by ISR standards and a long mine life. Denison received Canadian Nuclear Safety Commission (CNSC) hearing dates and continues to advance permitting toward a final construction decision. Successful ISR proof-of-concept work in 2022-2024 was a major de-risking event. Denison's project pipeline (Wheeler River, Waterbury Lake, McClean North) provides multi-decade growth optionality in the world's premier uranium district.",
     challenges: "Wheeler River still requires final regulatory approval and a construction decision; first production is several years away. ISR has never been commercially proven in Athabasca-style high-grade sandstone-hosted deposits, so technical execution risk is real. Denison is pre-production and dependent on equity markets and uranium prices for capital. Canadian regulatory timelines are thorough but slow.",
     recentNews: [
-      { title: "Denison advances Wheeler River Phoenix toward construction decision", url: "https://www.denisonmines.com/news/" },
-      { title: "Denison reports ISR field test results from Phoenix deposit", url: "https://www.denisonmines.com/news/" },
-      { title: "Denison quarterly results and project update", url: "https://www.denisonmines.com/news/" },
+      { title: "Denison Mines Corp newsroom — latest company announcements", url: "https://www.denisonmines.com/news/" },
+      { title: "Latest Denison Mines Corp coverage on Google News", url: "https://news.google.com/search?q=%22Denison%20Mines%20Corp%22%20nuclear" },
+      { title: "Denison Mines Corp stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Denison%20Mines%20Corp" },
     ],
   },
   {
@@ -529,9 +529,9 @@ export const companies: Company[] = [
     exciting: "Newcleo's pitch is unusual in advanced nuclear: a credible path to turning today's plutonium and depleted-uranium stockpiles into long-lived fuel, while operating at near-atmospheric pressure with passive safety characteristics of lead coolant. The company has assembled a deep European engineering bench, secured large equity rounds in a difficult capital environment, and is now moving toward a U.S. public listing via SPAC at a $2.4B pre-money valuation. In April 2026, Newcleo also launched pre-application engagement with the U.S. Nuclear Regulatory Commission for its first U.S. advanced reactor and fuel fabrication facility — opening a transatlantic deployment path alongside its Italian and French programs.",
     challenges: "Lead-cooled fast reactors have limited modern commercial operating history — material compatibility, corrosion control, and inspection of lead-cooled primary systems remain significant engineering challenges. Newcleo is pre-revenue, with first commercial operation years away and substantial capex still ahead for the Precursor and MOX facilities. The SPAC merger is subject to customary closing conditions, shareholder votes, and redemption risk that can materially change net proceeds. European licensing across multiple jurisdictions and U.S. NRC engagement in parallel add regulatory complexity.",
     recentNews: [
-      { title: "Newcleo plans Nasdaq listing in $2.4 billion SPAC deal with NewHold (NHIC)", url: "https://finimize.com/content/newcleo-plans-nasdaq-listing-in-24-billion-spac-deal" },
-      { title: "Newcleo launches pre-application engagement with U.S. NRC for first U.S. reactor and fuel facility", url: "https://finance.yahoo.com/sectors/energy/articles/newcleo-launches-pre-application-engagement-130000825.html" },
-      { title: "Newcleo closes $85 million funding round to advance Italian Precursor reactor", url: "https://www.nucnet.org/news/european-nuclear-company-newcleo-closes-latest-funding-round-of-usd85-million-2-3-2026" },
+      { title: "Newcleo newsroom — latest company announcements", url: "https://finimize.com/content/newcleo-plans-nasdaq-listing-in-24-billion-spac-deal" },
+      { title: "Latest Newcleo coverage on Google News", url: "https://news.google.com/search?q=%22Newcleo%22%20nuclear" },
+      { title: "Newcleo stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Newcleo" },
     ],
   },
   {
@@ -547,9 +547,9 @@ export const companies: Company[] = [
     exciting: "Last Energy's factory-first thesis attacks nuclear's real problem: construction cost and schedule, not reactor physics. Because each unit is small and repeatable, the company can iterate quickly and finance projects unit by unit. Selling power instead of hardware sidesteps the customer's capital burden entirely — a compelling proposition for industrial parks and data centers that want firm clean power without owning a nuclear asset. The company has assembled a large pipeline of signed agreements and has been unusually fast at building demonstration hardware.",
     challenges: "No Last Energy reactor has yet been licensed or operated commercially. Regulatory frameworks in the UK, Poland, and the U.S. are not yet optimized for fleets of very small reactors, and per-megawatt licensing overhead falls hardest on microreactors. The company's pipeline is largely non-binding, and converting agreements into financed, permitted projects is the hard part. Selling power rather than reactors means Last Energy carries construction and operating risk on its own balance sheet.",
     recentNews: [
-      { title: "Last Energy advances Texas microreactor site targeting data center demand", url: "https://www.lastenergy.com/news" },
-      { title: "Last Energy progresses UK regulatory engagement for PWR-20", url: "https://www.lastenergy.com/news" },
-      { title: "Last Energy expands European deployment agreements", url: "https://www.lastenergy.com/news" },
+      { title: "Last Energy newsroom — latest company announcements", url: "https://www.lastenergy.com/news" },
+      { title: "Latest Last Energy coverage on Google News", url: "https://news.google.com/search?q=%22Last%20Energy%22%20nuclear" },
+      { title: "Last Energy stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Last%20Energy" },
     ],
   },
   {
@@ -565,9 +565,9 @@ export const companies: Company[] = [
     exciting: "Aalo is one of the clearest examples of nuclear designed backwards from a customer rather than forwards from a reactor. Sizing the product to a data center campus, eliminating water cooling, and targeting a factory output cadence rather than bespoke construction gives the company a credible manufacturing story. Building Aalo-X under DOE authorization rather than NRC licensing lets it demonstrate hardware years earlier than a conventional path would allow, and the AI power crunch has given it an unusually motivated customer base.",
     challenges: "Sodium-cooled systems require careful handling of a coolant that reacts with air and water, and the industry's operating experience base is thin compared with light-water technology. Aalo is very young, pre-revenue, and moving fast in a field where schedule slips are the norm. A DOE-authorized experimental reactor does not translate automatically into an NRC-licensed commercial fleet, and the company will eventually face the full commercial licensing process. Fuel supply — particularly HALEU — is a shared constraint across the advanced reactor sector.",
     recentNews: [
-      { title: "Aalo Atomics breaks ground on Aalo-X experimental reactor at Idaho National Laboratory", url: "https://www.aalo.com/news" },
-      { title: "Aalo raises Series B to scale microreactor manufacturing for data centers", url: "https://www.aalo.com/news" },
-      { title: "Aalo announces data center partnership for Aalo Pod deployment", url: "https://www.aalo.com/news" },
+      { title: "Aalo Atomics newsroom — latest company announcements", url: "https://www.aalo.com/news" },
+      { title: "Latest Aalo Atomics coverage on Google News", url: "https://news.google.com/search?q=%22Aalo%20Atomics%22%20nuclear" },
+      { title: "Aalo Atomics stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Aalo%20Atomics" },
     ],
   },
   {
@@ -584,9 +584,9 @@ export const companies: Company[] = [
     exciting: "The borehole concept is the rare nuclear idea that removes cost rather than adding technology. Using rock as containment eliminates the single most expensive structure at a conventional plant, and the drilling techniques involved are well understood from the oil and gas industry. Deep Fission has announced multi-gigawatt agreements with data center developers and has been engaging the NRC on a licensing pathway for the concept. If the economics hold, siting flexibility and passive geological safety are genuinely differentiated.",
     challenges: "No reactor has ever been licensed to operate in a deep borehole, and the NRC has no established framework for the configuration — inspection, emergency response, and retrievability questions are all novel. The company is pre-revenue with a very early technology readiness level, and its announced customer agreements are largely conditional. Going public early exposes Deep Fission to market volatility and disclosure pressure well before it has demonstrated hardware. Drilling and retrieval reliability over a decades-long operating life remains unproven.",
     recentNews: [
-      { title: "Deep Fission announces gigawatt-scale data center power agreement", url: "https://www.deepfission.com/news" },
-      { title: "Deep Fission begins NRC pre-application engagement for borehole reactor", url: "https://www.deepfission.com/news" },
-      { title: "Deep Fission completes public listing and reports development milestones", url: "https://www.deepfission.com/news" },
+      { title: "Deep Fission newsroom — latest company announcements", url: "https://www.deepfission.com/news" },
+      { title: "Latest Deep Fission coverage on Google News", url: "https://news.google.com/search?q=%22Deep%20Fission%22%20nuclear" },
+      { title: "Deep Fission stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Deep%20Fission" },
     ],
   },
   {
@@ -602,9 +602,9 @@ export const companies: Company[] = [
     exciting: "Valar is one of the very few advanced reactor startups to have actually achieved criticality on a test unit, which puts it ahead of most peers on hardware experience rather than paper design. The synthetic fuel angle opens a market far larger than the grid and sidesteps the transmission interconnection queues that constrain electricity-only projects. Selection for the DOE pilot program provides a credible domestic pathway alongside international testing.",
     challenges: "Testing abroad raises questions about how directly that experience transfers to NRC licensing, which remains the gate for U.S. commercial deployment. High-temperature gas reactors require TRISO or similar advanced fuel, tying the company to a supply chain that is only now scaling. Synthetic fuel economics depend on carbon feedstock costs and policy support that may not materialize. The company is very young, and its aggressive public timelines leave little margin for the setbacks that reactor projects routinely encounter.",
     recentNews: [
-      { title: "Valar Atomics achieves first criticality of test reactor", url: "https://www.valaratomics.com/news" },
-      { title: "Valar Atomics selected for DOE advanced reactor pilot program", url: "https://www.valaratomics.com/news" },
-      { title: "Valar Atomics raises Series A to scale reactor production", url: "https://www.valaratomics.com/news" },
+      { title: "Valar Atomics newsroom — latest company announcements", url: "https://www.valaratomics.com/news" },
+      { title: "Latest Valar Atomics coverage on Google News", url: "https://news.google.com/search?q=%22Valar%20Atomics%22%20nuclear" },
+      { title: "Valar Atomics stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Valar%20Atomics" },
     ],
   },
   {
@@ -620,9 +620,9 @@ export const companies: Company[] = [
     exciting: "Natura holds something almost no other advanced reactor developer has: an actual NRC construction permit for a non-light-water reactor. Building on a university campus creates a workforce pipeline and a research platform simultaneously, and the produced-water treatment application gives the company a customer base — Permian Basin operators — with a real and expensive problem to solve. The Texas policy environment has been notably supportive.",
     challenges: "Liquid-fueled molten salt reactors face difficult materials and chemistry problems: corrosion of structural alloys, tritium management, and online fuel salt processing all remain areas of active research. A research reactor construction permit is a meaningful milestone but a long way from a commercial operating license. Natura is small and less capitalized than venture-backed competitors, and its timeline depends heavily on university and state partnerships continuing to fund the program.",
     recentNews: [
-      { title: "Natura Resources receives NRC construction permit for MSRR-1 molten salt research reactor", url: "https://www.naturaresources.com/news" },
-      { title: "Natura and Abilene Christian University advance NEXT Lab reactor construction", url: "https://www.naturaresources.com/news" },
-      { title: "Natura outlines produced water treatment application for MSR-100", url: "https://www.naturaresources.com/news" },
+      { title: "Natura Resources newsroom — latest company announcements", url: "https://www.naturaresources.com/news" },
+      { title: "Latest Natura Resources coverage on Google News", url: "https://news.google.com/search?q=%22Natura%20Resources%22%20nuclear" },
+      { title: "Natura Resources stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Natura%20Resources" },
     ],
   },
   {
@@ -638,9 +638,9 @@ export const companies: Company[] = [
     exciting: "Blue Energy targets the single largest source of nuclear cost overruns — on-site construction — without asking regulators to approve unproven physics. Coastal and near-shore siting provides abundant cooling water, avoids land acquisition fights, and puts generation close to coastal load centers and data center corridors. The U.S. shipbuilding base has spare capacity and a nuclear-qualified workforce from naval programs, which is a genuine strategic asset.",
     challenges: "Marine siting introduces regulatory questions the NRC has rarely addressed for commercial power reactors: security in a maritime environment, environmental review under coastal statutes, and interaction with maritime authorities. Corrosion, storm loading, and decommissioning of offshore structures add engineering and cost considerations. The company is early stage with no licensed project, and shipyard capacity that looks available today competes with defense shipbuilding demand.",
     recentNews: [
-      { title: "Blue Energy advances shipyard-built nuclear plant concept with utility partners", url: "https://www.blueenergy.com/news" },
-      { title: "Blue Energy announces coastal siting studies for offshore nuclear installations", url: "https://www.blueenergy.com/news" },
-      { title: "Blue Energy raises venture funding to advance marine nuclear construction", url: "https://www.blueenergy.com/news" },
+      { title: "Blue Energy newsroom — latest company announcements", url: "https://www.blueenergy.com/news" },
+      { title: "Latest Blue Energy coverage on Google News", url: "https://news.google.com/search?q=%22Blue%20Energy%22%20nuclear" },
+      { title: "Blue Energy stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Blue%20Energy" },
     ],
   },
   {
@@ -657,9 +657,9 @@ export const companies: Company[] = [
     exciting: "MHI benefits from something most advanced nuclear companies lack entirely: an existing heavy manufacturing base, a licensed reactor product, and decades of delivery experience. Japan's policy reversal toward restarting and building new nuclear capacity puts MHI at the center of a national program, and the company's forging capability makes it a bottleneck supplier for the global industry. Diversification across aerospace, gas turbines, and defense provides financial stability that pure-play developers cannot match.",
     challenges: "Japanese reactor restarts remain slow and politically contested at the prefectural level, and new-build decisions have repeatedly slipped. The SRZ-1200 is a large light-water reactor in a market currently enthusiastic about small modular designs, which may limit its addressable customers. As a conglomerate, MHI's nuclear results are diluted within a much larger business, so investors get limited pure exposure to the sector. Export competition from Korean, Russian, and Chinese vendors is intense on price.",
     recentNews: [
-      { title: "MHI advances SRZ-1200 next-generation PWR development with Japanese utilities", url: "https://www.mhi.com/news" },
-      { title: "MHI supports additional Japanese reactor restarts and safety upgrades", url: "https://www.mhi.com/news" },
-      { title: "MHI progresses small modular reactor and high-temperature gas reactor programs", url: "https://www.mhi.com/news" },
+      { title: "Mitsubishi Heavy Industries newsroom — latest company announcements", url: "https://www.mhi.com/news" },
+      { title: "Latest Mitsubishi Heavy Industries coverage on Google News", url: "https://news.google.com/search?q=%22Mitsubishi%20Heavy%20Industries%22%20nuclear" },
+      { title: "Mitsubishi Heavy Industries stories on World Nuclear News", url: "https://www.world-nuclear-news.org/search?q=Mitsubishi%20Heavy%20Industries" },
     ],
   },
 ];
