@@ -3,6 +3,7 @@ import { useEffect, useRef } from "react";
 import { ArrowLeft, ExternalLink, TrendingUp, Building2, MapPin, ArrowRight, AlertTriangle, DollarSign } from "lucide-react";
 import { BRAND_MARK } from "@/lib/brand";
 import { companies } from "./Business";
+import SocialFeed from "@/components/SocialFeed";
 
 /* @todo: 
    - Add more detailed press release sections per company (currently links to newsrooms)
@@ -187,6 +188,7 @@ const CompanyProfile = () => {
               </li>
             ))}
           </ul>
+          <SocialFeed accounts={company.social} />
           <div className="flex flex-wrap gap-3 text-sm">
             <a
               href={`https://www.google.com/search?q=${encodeURIComponent(company.name + ' nuclear energy news')}&tbm=nws`}
