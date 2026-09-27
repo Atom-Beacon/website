@@ -14,6 +14,17 @@ export interface Company {
   exchange?: string;
   isPublic: boolean;
   fundingInfo?: string;
+  /** Social accounts. Bluesky & Mastodon show the latest post (free public APIs); others show a link. */
+  social?: SocialAccount[];
+}
+
+export type SocialPlatform = "bluesky" | "mastodon" | "x" | "linkedin" | "youtube" | "facebook" | "instagram" | "threads";
+
+export interface SocialAccount {
+  platform: SocialPlatform;
+  /** Bluesky: handle (e.g. name.bsky.social). Mastodon: user@instance. Others: display handle. */
+  handle: string;
+  url: string;
 }
 
 export const companies: Company[] = [
@@ -58,6 +69,11 @@ export const companies: Company[] = [
   {
     name: "NuScale Power",
     slug: "nuscale-power",
+    social: [
+      { platform: "x", handle: "@NuScale_Power", url: "https://x.com/NuScale_Power" },
+      { platform: "linkedin", handle: "NuScale Power", url: "https://www.linkedin.com/company/nuscale-power" },
+      { platform: "youtube", handle: "@NuScalePower", url: "https://www.youtube.com/@NuScalePower" },
+    ],
     website: "https://www.nuscalepower.com",
     hq: "Corvallis, Oregon, USA",
     focus: "Small Modular Reactor design and technology",
@@ -95,6 +111,10 @@ export const companies: Company[] = [
   {
     name: "Oklo Inc.",
     slug: "oklo",
+    social: [
+      { platform: "x", handle: "@oklo", url: "https://x.com/oklo" },
+      { platform: "linkedin", handle: "Oklo", url: "https://www.linkedin.com/company/oklo" },
+    ],
     website: "https://oklo.com",
     hq: "Santa Clara, California, USA",
     focus: "Advanced fission microreactors and fuel recycling",
