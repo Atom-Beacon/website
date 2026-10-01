@@ -31,6 +31,13 @@ export const companies: Company[] = [
   {
     name: "Cameco Corporation",
     slug: "cameco",
+    social: [
+      { platform: "x", handle: "@cameconews", url: "https://x.com/cameconews" },
+      { platform: "linkedin", handle: "@cameco-corporation", url: "https://www.linkedin.com/company/cameco-corporation" },
+      { platform: "youtube", handle: "@CamecoCorporation", url: "https://www.youtube.com/user/CamecoCorporation" },
+      { platform: "facebook", handle: "@Cameco.Careers", url: "https://www.facebook.com/Cameco.Careers" },
+      { platform: "instagram", handle: "@camecocommunity", url: "https://www.instagram.com/camecocommunity/" },
+    ],
     website: "https://www.cameco.com",
     hq: "Saskatoon, Saskatchewan, Canada",
     focus: "Uranium mining, refining, conversion, and fuel manufacturing",
@@ -50,6 +57,13 @@ export const companies: Company[] = [
   {
     name: "Constellation Energy",
     slug: "constellation-energy",
+    social: [
+      { platform: "x", handle: "@constellationeg", url: "https://x.com/constellationeg" },
+      { platform: "linkedin", handle: "@constellation-energy", url: "https://www.linkedin.com/company/constellation-energy" },
+      { platform: "youtube", handle: "@ConstellationEnergy", url: "https://www.youtube.com/user/ConstellationEnergy" },
+      { platform: "facebook", handle: "@ConstellationEnergy", url: "https://www.facebook.com/ConstellationEnergy" },
+      { platform: "instagram", handle: "@constellationenergy", url: "https://www.instagram.com/constellationenergy" },
+    ],
     website: "https://www.constellationenergy.com",
     hq: "Baltimore, Maryland, USA",
     focus: "Nuclear power plant operation, clean energy generation",
@@ -71,8 +85,10 @@ export const companies: Company[] = [
     slug: "nuscale-power",
     social: [
       { platform: "x", handle: "@NuScale_Power", url: "https://x.com/NuScale_Power" },
-      { platform: "linkedin", handle: "NuScale Power", url: "https://www.linkedin.com/company/nuscale-power" },
-      { platform: "youtube", handle: "@NuScalePower", url: "https://www.youtube.com/@NuScalePower" },
+      { platform: "linkedin", handle: "@nuscale-power", url: "https://www.linkedin.com/company/nuscale-power" },
+      { platform: "youtube", handle: "@NuScalePower", url: "https://www.youtube.com/channel/UCcPqU1xnFGtkTWX5HeP2u1A" },
+      { platform: "facebook", handle: "@nuscalepowercorp", url: "https://www.facebook.com/nuscalepowercorp" },
+      { platform: "instagram", handle: "@nuscale_power", url: "https://www.instagram.com/nuscale_power/" },
     ],
     website: "https://www.nuscalepower.com",
     hq: "Corvallis, Oregon, USA",
@@ -93,6 +109,10 @@ export const companies: Company[] = [
   {
     name: "TerraPower",
     slug: "terrapower",
+    social: [
+      { platform: "x", handle: "@terrapower", url: "https://x.com/terrapower" },
+      { platform: "linkedin", handle: "@terrapower", url: "https://www.linkedin.com/company/terrapower" },
+    ],
     website: "https://www.terrapower.com",
     hq: "Bellevue, Washington, USA",
     focus: "Advanced nuclear reactor design (Natrium sodium-cooled fast reactor)",
@@ -113,7 +133,8 @@ export const companies: Company[] = [
     slug: "oklo",
     social: [
       { platform: "x", handle: "@oklo", url: "https://x.com/oklo" },
-      { platform: "linkedin", handle: "Oklo", url: "https://www.linkedin.com/company/oklo" },
+      { platform: "linkedin", handle: "@oklo", url: "https://www.linkedin.com/company/oklo/" },
+      { platform: "facebook", handle: "@okloinc", url: "https://www.facebook.com/okloinc" },
     ],
     website: "https://oklo.com",
     hq: "Santa Clara, California, USA",
@@ -134,6 +155,13 @@ export const companies: Company[] = [
   {
     name: "BWX Technologies (BWXT)",
     slug: "bwxt",
+    social: [
+      { platform: "x", handle: "@BWXT", url: "https://x.com/BWXT" },
+      { platform: "linkedin", handle: "@bwxt", url: "https://www.linkedin.com/company/bwxt/" },
+      { platform: "youtube", handle: "@BWXTechnologies", url: "https://www.youtube.com/channel/UCSgCJ1E5p9alNfmbF_bGFWg" },
+      { platform: "facebook", handle: "@BWXTech", url: "https://www.facebook.com/BWXTech/" },
+      { platform: "instagram", handle: "@bwxtechnologies", url: "https://www.instagram.com/bwxtechnologies/" },
+    ],
     website: "https://www.bwxt.com",
     hq: "Lynchburg, Virginia, USA",
     focus: "Nuclear components, fuel, naval reactors, medical isotopes",
@@ -153,6 +181,12 @@ export const companies: Company[] = [
   {
     name: "Kairos Power",
     slug: "kairos-power",
+    social: [
+      { platform: "x", handle: "@kairospower", url: "https://x.com/kairospower" },
+      { platform: "linkedin", handle: "@kairospower", url: "https://www.linkedin.com/company/kairospower" },
+      { platform: "youtube", handle: "@kairospower", url: "https://www.youtube.com/@kairospower" },
+      { platform: "facebook", handle: "@KairosPower", url: "https://www.facebook.com/KairosPower" },
+    ],
     website: "https://kairospower.com",
     hq: "Alameda, California, USA",
     focus: "Fluoride salt-cooled high-temperature reactor (KP-FHR)",
@@ -171,6 +205,11 @@ export const companies: Company[] = [
   {
     name: "Centrus Energy",
     slug: "centrus-energy",
+    social: [
+      { platform: "x", handle: "@centrus_energy", url: "https://x.com/centrus_energy" },
+      { platform: "linkedin", handle: "@centrusenergy", url: "https://www.linkedin.com/company/centrusenergy" },
+      { platform: "facebook", handle: "@CentrusEnergyCorp", url: "https://www.facebook.com/CentrusEnergyCorp" },
+    ],
     website: "https://www.centrusenergy.com",
     hq: "Bethesda, Maryland, USA",
     focus: "Uranium enrichment and HALEU production",
@@ -190,6 +229,10 @@ export const companies: Company[] = [
   {
     name: "GE Vernova (GE Hitachi Nuclear Energy)",
     slug: "ge-vernova",
+    social: [
+      { platform: "x", handle: "@gvhnuclear", url: "https://x.com/gvhnuclear" },
+      { platform: "linkedin", handle: "@ge-vernova-hitachi-nuclear-energy", url: "https://www.linkedin.com/company/ge-vernova-hitachi-nuclear-energy" },
+    ],
     website: "https://www.gevernova.com/nuclear",
     hq: "Wilmington, North Carolina, USA (GE Hitachi); Cambridge, Massachusetts (GE Vernova)",
     focus: "Nuclear reactor design, services, and SMR technology",
@@ -209,6 +252,12 @@ export const companies: Company[] = [
   {
     name: "Westinghouse Electric Company",
     slug: "westinghouse",
+    social: [
+      { platform: "x", handle: "@WECNuclear", url: "https://x.com/WECNuclear" },
+      { platform: "linkedin", handle: "@westinghouse-electric-company", url: "https://www.linkedin.com/company/westinghouse-electric-company/" },
+      { platform: "youtube", handle: "@westinghousenuclear", url: "https://www.youtube.com/user/westinghousenuclear" },
+      { platform: "facebook", handle: "@WestinghouseNuclear", url: "https://www.facebook.com/WestinghouseNuclear" },
+    ],
     website: "https://www.westinghousenuclear.com",
     hq: "Cranberry Township, Pennsylvania, USA",
     focus: "Nuclear reactor design, fuel, services, and decommissioning",
@@ -227,6 +276,12 @@ export const companies: Company[] = [
   {
     name: "Framatome",
     slug: "framatome",
+    social: [
+      { platform: "linkedin", handle: "@framatome", url: "https://www.linkedin.com/company/framatome" },
+      { platform: "youtube", handle: "@framatome", url: "https://www.youtube.com/framatome" },
+      { platform: "facebook", handle: "@Framatome", url: "https://www.facebook.com/p/Framatome-61557285984948/" },
+      { platform: "instagram", handle: "@framatome_officiel", url: "https://www.instagram.com/framatome_officiel" },
+    ],
     website: "https://www.framatome.com",
     hq: "Paris, France",
     focus: "Nuclear reactor components, fuel, instrumentation, and services",
@@ -245,6 +300,11 @@ export const companies: Company[] = [
   {
     name: "Terrestrial Energy",
     slug: "terrestrial-energy",
+    social: [
+      { platform: "x", handle: "@TerrestrialMSR", url: "https://x.com/TerrestrialMSR" },
+      { platform: "linkedin", handle: "@terrestrial-energy-inc", url: "https://www.linkedin.com/company/terrestrial-energy-inc/" },
+      { platform: "youtube", handle: "@TerrestrialEnergy", url: "https://www.youtube.com/channel/UC1A7ki5BMGxF67V9boVbdIw" },
+    ],
     website: "https://www.terrestrialenergy.com",
     hq: "Oakville, Ontario, Canada",
     focus: "Integral Molten Salt Reactor (IMSR) design and development",
@@ -300,6 +360,12 @@ export const companies: Company[] = [
   {
     name: "China National Nuclear Corporation (CNNC)",
     slug: "cnnc",
+    social: [
+      { platform: "x", handle: "@CN_Nuclear_Corp", url: "https://x.com/CN_Nuclear_Corp" },
+      { platform: "youtube", handle: "@chinanationalnuclearcorp", url: "https://youtube.com/@chinanationalnuclearcorp" },
+      { platform: "facebook", handle: "@ChinaNationalNuclear", url: "https://www.facebook.com/ChinaNationalNuclear" },
+      { platform: "instagram", handle: "@cnnc_2024", url: "https://www.instagram.com/cnnc_2024" },
+    ],
     website: "https://en.cnnc.com.cn",
     hq: "Beijing, China",
     focus: "State nuclear development: reactor construction, fuel cycle, and R&D",
@@ -318,6 +384,12 @@ export const companies: Company[] = [
   {
     name: "EDF (Électricité de France)",
     slug: "edf",
+    social: [
+      { platform: "x", handle: "@EDFofficiel", url: "https://x.com/EDFofficiel" },
+      { platform: "linkedin", handle: "@edf", url: "https://www.linkedin.com/company/edf/" },
+      { platform: "youtube", handle: "@EDF", url: "https://www.youtube.com/EDF" },
+      { platform: "instagram", handle: "@edfofficiel", url: "https://www.instagram.com/edfofficiel/" },
+    ],
     website: "https://www.edf.fr/en",
     hq: "Paris, France",
     focus: "Utility-scale nuclear generation and new EPR2 reactor program",
@@ -336,6 +408,12 @@ export const companies: Company[] = [
   {
     name: "Commonwealth Fusion Systems",
     slug: "commonwealth-fusion-systems",
+    social: [
+      { platform: "x", handle: "@cfs_energy", url: "https://x.com/cfs_energy" },
+      { platform: "linkedin", handle: "@commonwealth-fusion-systems", url: "https://www.linkedin.com/company/commonwealth-fusion-systems" },
+      { platform: "youtube", handle: "@CommonwealthFusionSystems", url: "https://www.youtube.com/c/CommonwealthFusionSystems" },
+      { platform: "instagram", handle: "@cfs.energy", url: "https://www.instagram.com/cfs.energy/" },
+    ],
     website: "https://cfs.energy",
     hq: "Devens, Massachusetts, USA",
     focus: "Fusion energy development (SPARC tokamak and ARC power plant)",
@@ -354,6 +432,13 @@ export const companies: Company[] = [
   {
     name: "General Atomics",
     slug: "general-atomics",
+    social: [
+      { platform: "x", handle: "@generalatomics", url: "https://x.com/generalatomics" },
+      { platform: "linkedin", handle: "@general-atomics", url: "https://www.linkedin.com/company/general-atomics" },
+      { platform: "youtube", handle: "@generalatomics_official", url: "https://www.youtube.com/@generalatomics_official" },
+      { platform: "facebook", handle: "@GeneralAtomics", url: "https://www.facebook.com/GeneralAtomics" },
+      { platform: "instagram", handle: "@generalatomics", url: "https://www.instagram.com/generalatomics/" },
+    ],
     website: "https://www.ga.com",
     hq: "San Diego, California, USA",
     focus: "Fusion research, advanced reactors, and nuclear technology systems",
@@ -372,6 +457,12 @@ export const companies: Company[] = [
   {
     name: "Helion Energy",
     slug: "helion-energy",
+    social: [
+      { platform: "x", handle: "@helion_energy", url: "https://x.com/helion_energy" },
+      { platform: "linkedin", handle: "@helion-energy", url: "https://www.linkedin.com/company/helion-energy" },
+      { platform: "youtube", handle: "@helionenergy", url: "https://www.youtube.com/c/helionenergy" },
+      { platform: "instagram", handle: "@helionenergy", url: "https://www.instagram.com/helionenergy" },
+    ],
     website: "https://www.helionenergy.com",
     hq: "Everett, Washington, USA",
     focus: "Fusion energy — pulsed non-ignition field-reversed configuration",
@@ -390,6 +481,12 @@ export const companies: Company[] = [
   {
     name: "X-energy",
     slug: "x-energy",
+    social: [
+      { platform: "x", handle: "@xenergynuclear", url: "https://x.com/xenergynuclear" },
+      { platform: "linkedin", handle: "@x-energy", url: "https://www.linkedin.com/company/x-energy" },
+      { platform: "facebook", handle: "@xenergynuclear", url: "https://www.facebook.com/xenergynuclear/" },
+      { platform: "instagram", handle: "@xenergynuclear", url: "https://www.instagram.com/xenergynuclear/" },
+    ],
     website: "https://x-energy.com",
     hq: "Rockville, Maryland, USA",
     focus: "High-Temperature Gas-Cooled Reactor (HTGR) and TRISO fuel manufacturing",
@@ -408,6 +505,12 @@ export const companies: Company[] = [
   {
     name: "Holtec International",
     slug: "holtec",
+    social: [
+      { platform: "x", handle: "@holtecintl", url: "https://x.com/holtecintl" },
+      { platform: "linkedin", handle: "@holtec-international", url: "https://www.linkedin.com/company/holtec-international" },
+      { platform: "youtube", handle: "@HoltecInternational", url: "https://www.youtube.com/channel/UC76KA6aBJ3lYmbsc5uSBXaw" },
+      { platform: "facebook", handle: "@holtecinternational", url: "https://www.facebook.com/holtecinternational/" },
+    ],
     website: "https://www.holtec.com",
     hq: "Camden, New Jersey, USA",
     focus: "SMR design, spent fuel storage, and nuclear plant decommissioning",
@@ -426,6 +529,10 @@ export const companies: Company[] = [
   {
     name: "Rolls-Royce SMR",
     slug: "rolls-royce-smr",
+    social: [
+      { platform: "linkedin", handle: "@rolls-royce-smr", url: "https://www.linkedin.com/company/rolls-royce-smr" },
+      { platform: "youtube", handle: "@Rolls-RoyceSMR", url: "https://www.youtube.com/@Rolls-RoyceSMR" },
+    ],
     website: "https://www.rolls-royce-smr.com",
     hq: "Derby, United Kingdom",
     focus: "Factory-built small modular reactor for UK and international markets",
@@ -445,6 +552,10 @@ export const companies: Company[] = [
   {
     name: "Radiant Industries",
     slug: "radiant",
+    social: [
+      { platform: "linkedin", handle: "@r-a-d-i-a-n-t", url: "https://www.linkedin.com/company/r-a-d-i-a-n-t" },
+      { platform: "youtube", handle: "@RadiantNuclear", url: "https://www.youtube.com/@RadiantNuclear" },
+    ],
     website: "https://www.radiantnuclear.com",
     hq: "El Segundo, California, USA",
     focus: "Portable nuclear microreactors to replace diesel generators",
@@ -463,6 +574,13 @@ export const companies: Company[] = [
   {
     name: "NANO Nuclear Energy",
     slug: "nano-nuclear",
+    social: [
+      { platform: "x", handle: "@nano_nuclear", url: "https://x.com/nano_nuclear" },
+      { platform: "linkedin", handle: "@nano-nuclear-energy-inc", url: "https://www.linkedin.com/company/nano-nuclear-energy-inc/" },
+      { platform: "youtube", handle: "@nanonuclearenergy", url: "https://www.youtube.com/@nanonuclearenergy" },
+      { platform: "facebook", handle: "@nanonuclearenergy", url: "https://www.facebook.com/nanonuclearenergy" },
+      { platform: "instagram", handle: "@nanonuclear", url: "https://www.instagram.com/nanonuclear/" },
+    ],
     website: "https://nanonuclearenergy.com",
     hq: "New York, New York, USA",
     focus: "Micro modular reactors, portable nuclear power, and fuel transportation",
@@ -482,6 +600,12 @@ export const companies: Company[] = [
   {
     name: "Lightbridge Corporation",
     slug: "lightbridge",
+    social: [
+      { platform: "x", handle: "@LightbridgeCorp", url: "https://x.com/LightbridgeCorp" },
+      { platform: "linkedin", handle: "@ltbridge", url: "https://www.linkedin.com/company/ltbridge" },
+      { platform: "youtube", handle: "@lightbridgecorporation", url: "https://www.youtube.com/@lightbridgecorporation" },
+      { platform: "threads", handle: "@lightbridgecorp", url: "https://www.threads.net/@lightbridgecorp" },
+    ],
     website: "https://www.ltbridge.com",
     hq: "Reston, Virginia, USA",
     focus: "Advanced metallic nuclear fuel technology",
@@ -501,6 +625,10 @@ export const companies: Company[] = [
   {
     name: "Uranium Energy Corp",
     slug: "uranium-energy-corp",
+    social: [
+      { platform: "x", handle: "@uraniumenergy", url: "https://x.com/uraniumenergy" },
+      { platform: "linkedin", handle: "@uranium-energy-corp", url: "https://www.linkedin.com/company/uranium-energy-corp/" },
+    ],
     website: "https://www.uraniumenergy.com",
     hq: "Corpus Christi, Texas, USA",
     focus: "U.S.-focused uranium mining, exploration, and physical uranium holdings",
@@ -520,6 +648,12 @@ export const companies: Company[] = [
   {
     name: "Denison Mines Corp",
     slug: "denison-mines",
+    social: [
+      { platform: "x", handle: "@DenisonMinesCo", url: "https://x.com/DenisonMinesCo" },
+      { platform: "linkedin", handle: "@denison-mines-usa-corp-", url: "https://www.linkedin.com/company/denison-mines-usa-corp-" },
+      { platform: "facebook", handle: "@denisonmines", url: "https://www.facebook.com/denisonmines" },
+      { platform: "instagram", handle: "@denisonminesco", url: "https://www.instagram.com/denisonminesco" },
+    ],
     website: "https://www.denisonmines.com",
     hq: "Toronto, Ontario, Canada",
     focus: "Uranium exploration and development in Canada's Athabasca Basin",
@@ -539,6 +673,10 @@ export const companies: Company[] = [
   {
     name: "Newcleo",
     slug: "newcleo",
+    social: [
+      { platform: "x", handle: "@newcleoenergy", url: "https://x.com/newcleoenergy" },
+      { platform: "linkedin", handle: "@newcleo", url: "https://www.linkedin.com/company/newcleo/" },
+    ],
     website: "https://www.newcleo.com",
     hq: "London, United Kingdom (with operations in Italy, France, and Switzerland)",
     focus: "Lead-cooled fast reactor (LFR) technology and MOX fuel fabrication",
@@ -557,6 +695,9 @@ export const companies: Company[] = [
   {
     name: "Last Energy",
     slug: "last-energy",
+    social: [
+      { platform: "linkedin", handle: "@lastenergy", url: "https://www.linkedin.com/company/lastenergy" },
+    ],
     website: "https://www.lastenergy.com",
     hq: "Washington, D.C., United States",
     focus: "20 MWe factory-built PWR microreactors sold directly to industrial power buyers",
@@ -575,6 +716,10 @@ export const companies: Company[] = [
   {
     name: "Aalo Atomics",
     slug: "aalo-atomics",
+    social: [
+      { platform: "x", handle: "@AaloAtomics", url: "https://x.com/AaloAtomics" },
+      { platform: "linkedin", handle: "@aalo-atomics", url: "https://www.linkedin.com/company/aalo-atomics/" },
+    ],
     website: "https://www.aalo.com",
     hq: "Austin, Texas, United States",
     focus: "Sodium-cooled microreactors purpose-built for AI data center campuses",
@@ -593,6 +738,12 @@ export const companies: Company[] = [
   {
     name: "Deep Fission",
     slug: "deep-fission",
+    social: [
+      { platform: "x", handle: "@DeepFission", url: "https://x.com/DeepFission" },
+      { platform: "linkedin", handle: "@deep-fission", url: "https://www.linkedin.com/company/deep-fission/" },
+      { platform: "youtube", handle: "@DeepFission", url: "https://www.youtube.com/@DeepFission" },
+      { platform: "facebook", handle: "@Deep.Fission.US", url: "https://www.facebook.com/Deep.Fission.US/" },
+    ],
     website: "https://www.deepfission.com",
     hq: "Berkeley, California, United States",
     focus: "Small pressurized water reactors emplaced a mile underground in borehole shafts",
@@ -612,6 +763,10 @@ export const companies: Company[] = [
   {
     name: "Valar Atomics",
     slug: "valar-atomics",
+    social: [
+      { platform: "x", handle: "@valaratomics", url: "https://x.com/valaratomics" },
+      { platform: "linkedin", handle: "@valar-atomics", url: "https://www.linkedin.com/company/valar-atomics/" },
+    ],
     website: "https://www.valaratomics.com",
     hq: "El Segundo, California, United States",
     focus: "High-temperature gas-cooled microreactors for electricity and synthetic fuel production",
@@ -630,6 +785,11 @@ export const companies: Company[] = [
   {
     name: "Natura Resources",
     slug: "natura-resources",
+    social: [
+      { platform: "x", handle: "@NaturaResources", url: "https://x.com/NaturaResources" },
+      { platform: "linkedin", handle: "@naturaresources", url: "https://www.linkedin.com/company/naturaresources/" },
+      { platform: "facebook", handle: "@NaturaResourcesLLC", url: "https://www.facebook.com/NaturaResourcesLLC" },
+    ],
     website: "https://www.naturaresources.com",
     hq: "Abilene, Texas, United States",
     focus: "Molten salt reactors for university research, medical isotopes, and produced water treatment",
@@ -648,6 +808,10 @@ export const companies: Company[] = [
   {
     name: "Blue Energy",
     slug: "blue-energy",
+    social: [
+      { platform: "x", handle: "@Blue_Energy_Co", url: "https://x.com/Blue_Energy_Co" },
+      { platform: "linkedin", handle: "@blue-energy-co", url: "https://www.linkedin.com/company/blue-energy-co/" },
+    ],
     website: "https://www.blueenergy.com",
     hq: "Redwood City, California, United States",
     focus: "Shipyard-built nuclear plants installed on offshore and near-shore marine foundations",
@@ -666,6 +830,13 @@ export const companies: Company[] = [
   {
     name: "Mitsubishi Heavy Industries",
     slug: "mitsubishi-heavy-industries",
+    social: [
+      { platform: "x", handle: "@MHI_Group", url: "https://x.com/MHI_Group" },
+      { platform: "linkedin", handle: "@mitsubishi-heavy-industries", url: "https://www.linkedin.com/company/mitsubishi-heavy-industries" },
+      { platform: "youtube", handle: "@DiscoverMHI", url: "https://www.youtube.com/user/DiscoverMHI" },
+      { platform: "facebook", handle: "@mhi.ltd", url: "https://www.facebook.com/mhi.ltd/" },
+      { platform: "instagram", handle: "@mhi_groupjp", url: "https://www.instagram.com/mhi_groupjp" },
+    ],
     website: "https://www.mhi.com",
     hq: "Tokyo, Japan",
     focus: "PWR reactor supply, plant restarts, SRZ-1200 next-generation reactor, and heavy nuclear components",
