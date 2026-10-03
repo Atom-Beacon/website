@@ -266,9 +266,13 @@ const Blog = () => {
               
               {expandedPost === post.id ? (
                 <div className="prose max-w-none">
-                  {post.content.split('\n\n').map((para, i) => (
-                    <p key={i} className="text-muted-foreground leading-relaxed mb-4">{para}</p>
-                  ))}
+                  {post.content.split('\n\n').map((para, i) =>
+                    para.startsWith('## ') ? (
+                      <h3 key={i} className="font-heading text-xl font-semibold text-foreground mt-8 mb-3">{para.slice(3)}</h3>
+                    ) : (
+                      <p key={i} className="text-muted-foreground leading-relaxed mb-4">{para}</p>
+                    )
+                  )}
                   <button
                     onClick={() => setExpandedPost(null)}
                     className="text-primary font-medium hover:underline mt-2"
