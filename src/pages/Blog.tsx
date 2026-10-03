@@ -14,6 +14,55 @@ interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    id: "9",
+    title: "Clinch River Opens the Door to America's First Commercial SMR",
+    author: "Editorial Team",
+    date: "October 1, 2026",
+    excerpt: "A 14-month federal review has cleared TVA to build a BWRX-300 in Tennessee. The permit is a real milestone for small modular reactors — and the next test is turning permission into a working plant.",
+    content: `A small reactor has crossed a large threshold. On September 29, the U.S. Nuclear Regulatory Commission issued the Tennessee Valley Authority a construction permit for a GE Vernova Hitachi BWRX-300 at Clinch River, near Oak Ridge, Tennessee. It is the first U.S. construction permit for a commercial small modular reactor. The decision does not put electricity on the grid tomorrow. It does make a once-abstract proposition concrete: a utility now has federal permission to build this particular reactor on this particular site.
+
+## What the permit actually changes
+
+The NRC completed its formal review in 14 months, four months ahead of its schedule. TVA's application arrived in stages in spring 2025, but the clock the agency reports starts when it formally began reviewing the application in July 2025. That distinction matters: the 14-month figure describes the regulatory review, not the entire period of design, site study, public consultation, or pre-application work. The agency says its staff completed a safety evaluation in June and held a public hearing in Oak Ridge in August. Speed alone would not be a success; a documented safety decision and an open process are what give a quicker review its value.
+
+Clinch River was not chosen on a blank map. TVA secured an early site permit there in 2019, years before this week's decision. The property has existing transmission corridors, road access, and a history of nuclear site work, and sits near the Oak Ridge National Laboratory and a skilled regional workforce. That preparation let TVA resolve some site questions before seeking permission for the specific reactor. Other developers will not necessarily repeat the same timetable without doing comparable groundwork.
+
+Nor is this the first advanced-reactor construction permit of 2026. TerraPower's Natrium project in Wyoming received one in March. The more precise first here is the commercial SMR category, and, for GE Vernova Hitachi, the first U.S. construction permit for its BWRX-300. Ontario's Darlington project has already received a Canadian license to construct the same reactor design. Each jurisdiction has its own rules, but experience with a common design could help the supply chain and future applicants learn from one project to the next.
+
+## A smaller unit, built on familiar physics
+
+The proposed BWRX-300 is a 300-megawatt-electric boiling-water reactor. In this type of plant, heat from fission turns water into steam to drive a turbine. GE Vernova Hitachi describes its design as a simplified descendant of established boiling-water technology rather than a wholly new fuel-and-coolant system. It uses natural circulation and passive safety features that reduce reliance on powered equipment for certain safety functions. These are important engineering choices, not a promise that a plant can dispense with trained operators, inspections, emergency planning, or independent oversight.
+
+At roughly one-third the electric output of a typical large reactor unit, a 300-MW plant could let a utility add capacity in smaller steps. Repeating standardized components may eventually shorten construction and make costs more predictable. But the economics are still a hypothesis to be tested by real procurement, construction, and operation. A smaller reactor is not automatically a cheaper kilowatt-hour; first-of-a-kind work, labor availability, financing, and the number of units ordered all affect the final price.
+
+This is why the permit is simultaneously a technological and a business milestone. A supplier cannot build a dependable production line on renderings alone. A named project with an authorized design gives component makers, construction firms, and utilities a more credible basis for ordering equipment and planning workforce capacity. The strongest evidence for a scalable fleet will come later, when schedules, costs, and operating performance can be measured rather than forecast.
+
+## Room for every source on the grid
+
+TVA's task is not to choose nuclear instead of every other resource. It is to serve a growing region with a dependable portfolio. Solar and wind can add low-emissions electricity quickly and across many sites. Hydropower, storage, natural gas, existing nuclear plants, and other resources each provide different kinds of capacity and flexibility. A BWRX-300 could contribute a steady low-carbon anchor within that wider system, particularly when demand stays high after sunset or wind generation falls. Nuclear output does not remove the need for transmission, storage, or flexible operations; it gives planners one more tool.
+
+The scale also changes the planning conversation. A 300-MW unit can be considered alongside distributed generation, local industrial demand, and upgrades to the wider grid rather than requiring the same single, gigawatt-scale commitment as a conventional large reactor. That does not mean it belongs at every substation or can operate without robust cooling, security, and grid connections. It means utilities may have more ways to match additions to their needs if this design proves buildable at a competitive cost.
+
+TVA itself has backed both advanced nuclear development and major solar growth. That combination is not a contradiction. An energy system can value sources for what they each do well while judging new projects on safety, affordability, reliability, and the people who live nearby.
+
+## Oak Ridge's next industrial test
+
+The location brings real advantages: an established nuclear research community, technical institutions, and potential partners in construction and manufacturing. TVA has assembled a coalition that includes GE Vernova Hitachi, Bechtel, BWX Technologies, utilities, engineering organizations, and Tennessee. The Department of Energy selected TVA for up to $400 million in cost-shared support for SMR deployment. Those commitments could build skills and supply capacity well beyond one site.
+
+Still, economic hopes should not be reported as jobs already created. Construction could support substantial skilled employment and suppliers if TVA proceeds, but a project-specific count of thousands of new permanent high-tech jobs is not established by the permit. TVA sought public input on its environmental review and the NRC held a local hearing; those opportunities matter, but neither proves unanimous community support. The best way to earn durable local confidence is to publish clear construction plans, listen to neighbors, and report costs and impacts honestly.
+
+Political support has helped carry advanced nuclear across administrations and congressional coalitions, but this project's fate now turns on execution. TVA has not announced a construction start or made a final board commitment to build. The construction permit authorizes covered work; it is not an operating license. Before fuel loading and power production, TVA must obtain that separate NRC approval. The early 2030s remains an aspiration for operation, not a guaranteed date.
+
+## From permission to proof
+
+For now, Clinch River has achieved exactly what its permit says: a safety-reviewed path to construction for a commercial SMR in the United States. The next milestones are less ceremonial — a final investment decision, equipment orders, construction performance, an operating license, and dependable electricity. Each will tell the public more about whether smaller reactors can be repeated affordably and safely.
+
+That is the positive possibility worth watching. If TVA can turn this authorized design into a well-built plant, Clinch River could offer utilities a practical new way to add clean, reliable power alongside solar, wind, hydro, storage, and the rest of the energy portfolio. A permit is not the finish line. It is a credible starting line for a more capable grid.
+
+Sources: U.S. Nuclear Regulatory Commission, “NRC Approves Construction of Nation’s First Small Modular Reactor” (September 29, 2026), https://www.nrc.gov/about-nrc/news-releases/2026/26-079; Tennessee Valley Authority, “TVA First U.S. Utility to Receive Construction Permit for BWRX-300 Advanced Nuclear Reactor” (September 29, 2026), https://www.prnewswire.com/news-releases/tva-first-us-utility-to-receive-construction-permit-for-bwrx-300-advanced-nuclear-reactor-302893324.html; GE Vernova Hitachi Nuclear Energy, Clinch River permit announcement (September 29, 2026), https://www.gevernova.com/news/press-releases/nrc-issues-first-us-construction-permit-bwrx-300-small-modular-reactor-tva-clinch-river; TVA, Clinch River Nuclear Site overview, https://tva.com/energy/our-power-system/nuclear/clinch-river-small-modular-reactor; American Nuclear Society, “TVA receives construction permit for Clinch River” (September 29, 2026), https://www.ans.org/news/2026-09-29/article-8445/tva-receives-construction-permit-for-clinch-river/; Engineering News-Record, “Federal Nuclear Regulator OKs TVA to Build First US Small Modular Reactor” (September 30, 2026), https://www.enr.com/articles/63737-federal-nuclear-regulator-oks-tva-to-build-first-us-small-modular-reactor.`,
+    tags: ["news", "SMR", "Clinch River", "BWRX-300", "policy"],
+  },
+  {
     id: "8",
     title: "A Global Buildout Takes Shape: Sweden, Canada, Korea, and the Race to Deploy",
     author: "Editorial Team",
