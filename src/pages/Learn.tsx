@@ -1,5 +1,6 @@
 import { Atom, Zap, Shield, Leaf, Factory, Recycle, ArrowRight, BookOpen } from "lucide-react";
 import { Link } from "react-router-dom";
+import { symphonyLessons, symphonyTitle } from "@/data/energySymphony";
 
 const topics = [
   {
@@ -54,6 +55,20 @@ const Learn = () => {
         <p className="text-muted-foreground mb-12 text-lg">
           Build your understanding of how nuclear energy works, why it matters, and how it fits into our clean energy future. Click any topic to dive deeper.
         </p>
+
+        <section aria-labelledby="symphony-heading" className="mb-12 border-y border-border py-8">
+          <p className="text-primary text-sm font-medium mb-2">Three-part learning series</p>
+          <h2 id="symphony-heading" className="font-heading text-2xl sm:text-3xl font-semibold mb-3">{symphonyTitle}</h2>
+          <p className="text-muted-foreground leading-relaxed mb-6">From balancing the grid to powering industry, discover how different energy sources can build a dependable system together.</p>
+          <div className="grid md:grid-cols-3 gap-6">
+            {symphonyLessons.map((lesson, i) => <Link key={lesson.slug} to={`/learn/energy-symphony/${lesson.slug}`} className="block min-w-0 group">
+              <p className="text-sm text-primary mb-2">Part {i + 1}</p>
+              <h3 className="font-heading text-xl font-semibold mb-2 group-hover:text-primary">{lesson.title}</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed mb-3">{lesson.summary}</p>
+              <span className="inline-flex items-center gap-1 text-primary text-sm font-medium">Read lesson <ArrowRight className="h-4 w-4" /></span>
+            </Link>)}
+          </div>
+        </section>
 
         <div className="space-y-6">
           {topics.map((topic, i) => (
