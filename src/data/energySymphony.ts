@@ -144,3 +144,68 @@ export const symphonyLessons: SymphonyLesson[] = [
     slug: "designing-the-energy-orchestra",
     title: "Designing the Energy Orchestra",
     summary: "Bring the pieces together: what makes an integrated energy system reliable, affordable, and practical?",
+    takeaway: "The best energy mix is a well-tested local design, not a universal recipe or a contest between technologies.",
+    sections: [
+      {
+        title: "Start with the job, not a favorite technology",
+        paragraphs: [
+          "Imagine planning energy for a coastal city with factories, apartment buildings, electric buses, and a growing port. Its needs include dependable electricity, winter heat, and perhaps hydrogen for industrial customers. Before choosing equipment, planners must ask when each need occurs, how much interruption is acceptable, and what the community can afford. Those questions define the job the energy system must do.",
+          "An integrated energy system connects multiple supplies and uses so they can work together. The connection may be physical, such as a heat pipeline, or operational, such as scheduling an electrolyzer around grid conditions. Simply placing a reactor, wind farm, and solar array near one another does not automatically create an optimized system. Integration requires controls, infrastructure, agreements, and a reason for each connection. [1]",
+        ],
+      },
+      {
+        title: "Two kinds of harmony",
+        paragraphs: [
+          "At the grid level, geographically separate nuclear, wind, solar, hydro, and other resources contribute through a shared electricity network. Their owners need not operate a single facility together. System operators coordinate flows and balance demand. This familiar form of integration already happens wherever a grid has a diverse generation mix. [2]",
+          "A tightly coupled hybrid system goes further. It might route some nuclear heat to industry, supply an electrolyzer from nuclear and renewable electricity, or coordinate storage with several generators. Such arrangements can create new value, but they also introduce equipment interfaces and competing priorities. Researchers evaluate configurations rather than treating all hybrids as one proven commercial product. [1]",
+        ],
+      },
+      {
+        title: "An operating example—and its proper boundaries",
+        paragraphs: [
+          "The United Arab Emirates offers a real example of nuclear and solar contributing to the same national electricity system. ENEC announced commercial operation of Barakah’s fourth reactor in 2024, completing the four-unit plant. Nuclear production and the country’s solar developments show how different low-carbon resources can contribute within a broader system. [3]",
+          "That is not the same as saying Barakah and a particular solar park form one directly coupled hybrid facility, or that nuclear alone balances every change in solar output. Gas generation, networks, operating reserves, and the rest of the system remain relevant. Keeping that distinction clear lets readers appreciate a genuine achievement without giving it capabilities the evidence does not establish. [2][3]",
+        ],
+      },
+      {
+        title: "Think in hours, seasons, and disruptions",
+        paragraphs: [
+          "A useful plan studies the sequence of demand and supply. A sunny day may provide abundant solar output, but evening demand can rise as solar production falls. Wind conditions can change over hours or days. Nuclear maintenance must be scheduled, water availability can constrain hydro, and electricity lines or generators can fail. A mix must work through these conditions, not only during its best afternoon. [2][4]",
+          "Batteries, pumped storage, flexible consumption, interconnections, and other resources serve different time scales. Demand response might move vehicle charging to a quieter hour, provided drivers still have enough charge when they need it. Heat storage can separate the timing of heat production and use. Every option has a limit; planners test what happens when several pressures occur together. [1][4]",
+        ],
+      },
+      {
+        title: "Affordability is a whole-system question",
+        paragraphs: [
+          "The cost of electricity from one generator is useful information, but it does not describe the entire cost of delivering dependable service. Transmission, storage, reserves, fuel, financing, and equipment replacement all contribute. So do construction schedules: a delayed asset may require temporary supply and carry financing costs before it produces anything. Comparing technologies fairly means asking the same service question of each proposed portfolio. [2][4]",
+          "Adding an industrial customer can create revenue, but only if the customer can pay for the energy and the connection is worthwhile. Running an electrolyzer only during occasional low-price hours may reduce electricity spending while leaving expensive equipment idle for much of the year. Running it more often improves utilization but changes energy costs. There is no universal answer without assumptions about prices, demand, and contracts. [1]",
+        ],
+      },
+      {
+        title: "Local conditions write the score",
+        paragraphs: [
+          "A sunny region, a windy coastline, a hydro-rich country, and a dense industrial area will not choose identical portfolios. Existing plants, transmission routes, workforce skills, water access, land use, and permitting all influence what is practical. Communities also deserve a voice in decisions about infrastructure, benefits, environmental effects, and long-term responsibilities. [1][2]",
+          "Coal, oil, and natural gas supplied the energy that built much of today’s economy and remain important in many regions. Nuclear, renewables, efficiency, storage, and emissions-reduction technologies can contribute to future goals in different ways. Respecting every source does not require ignoring trade-offs; it requires factual comparisons and a transition designed around real people rather than labels.",
+        ],
+      },
+      {
+        title: "A better test for the next exciting announcement",
+        paragraphs: [
+          "When a new energy project makes headlines, ask what it will deliver: electricity, useful heat, hydrogen, or some combination. Then ask whether it is operating, under construction, a demonstration, or a proposal. Look for the customer, the required connections, the permitting position, and the plan for outages. A technology can be promising while its business case or integration arrangements remain unfinished. [1]",
+          "The Energy Symphony is ultimately about designing cooperation. Steady generation, variable renewable output, flexible customers, storage, and strong networks can each improve the performance of the others when matched well. Progress comes from proving those connections and adapting them to local needs. The reward is practical: dependable energy for homes and industry, broader opportunities for engineers and communities, and more ways to build a lower-emissions future.",
+        ],
+      },
+    ],
+    example: {
+      title: "Choose a question worth asking",
+      question: "A proposed solar-and-nuclear industrial hub promises cheap hydrogen. What would you want to know before judging that claim?",
+      answer: "Check its operating status, electrolyzer capacity and expected utilization, electricity and heat inputs, water needs, hydrogen customer, transport costs, and outage plan. Ask whether the quoted cost includes financing, storage, and delivery. A compelling technology combination needs a credible complete-system case.",
+    },
+    sources: [
+      { title: "NREL — Flexible Nuclear Energy for Clean Energy Systems (2020)", url: "https://www.osti.gov/biblio/1665841/" },
+      { title: "IEA — Nuclear Power in a Clean Energy System (2019)", url: "https://www.iea.org/reports/nuclear-power-in-a-clean-energy-system" },
+      { title: "ENEC — Barakah Unit 4 commences commercial operation (2024)", url: "https://www.enec.ae/news/latest-news/uae-celebrates-historic-milestone-as-unit-4-of-the-barakah-plant-commences-commercial-operation/" },
+      { title: "DOE / INL — Study of Storage Requirements and Costs for Shaping Renewables and Nuclear Energy (2023)", url: "https://www.osti.gov/servlets/purl/1984047" },
+    ],
+  },
+];
