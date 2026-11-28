@@ -14,6 +14,47 @@ interface BlogPost {
 
 const posts: BlogPost[] = [
   {
+    id: "10",
+    title: "Steel, Fuel, and Criticality: Oklo Stacks Four Execution Milestones in Two Weeks",
+    author: "Editorial Team",
+    date: "November 28, 2026",
+    excerpt: "Unrestricted operations at Groves-1 in Texas, structural steel rising in Idaho, a multi-year HALEU deal with Centrus, and U.S. forging capacity for 27 modules — Oklo spent November turning advanced nuclear plans into physical supply chains.",
+    content: `In Lockhart, Texas, a nuclear reactor built on private land in less than a year is now cleared for unrestricted research, testing, and operator training. On November 11, Oklo announced that the U.S. Department of Energy cleared the final operations hold point for its Groves Isotope Test Reactor (Groves-1). That same week, structural concrete and steel went up at Oklo's first commercial-scale Aurora site in Idaho, definitive HALEU fuel contracts were signed with Centrus Energy, and a domestic forging reservation was locked in for 27 future reactor modules.
+
+Taken individually, each item is a useful operational update. Taken together across a two-week stretch in November, they show an advanced nuclear developer working through the unglamorous checklist that separates a slide deck from a fleet: operating experience, fuel supply, heavy manufacturing, and the balance sheet to pay for all three.
+
+## A working test reactor on private land
+
+Groves-1 is not a power plant. It is a low-power, water-cooled isotope test reactor capped at 100 watts thermal, fueled by five standard Framatome GAIA low-enriched uranium assemblies. It reached first criticality in August 2026 under the DOE's Reactor Pilot Program — less than a year after groundbreaking and the first reactor under that program to go critical on private land.
+
+Clearing the final DOE hold point in November moves Groves-1 from demonstration into day-to-day use. Oklo is already using startups to collect human-machine interface data with operator eye-tracking glasses, test control rod drive mechanisms, and qualify nuclear personnel. That operating experience feeds directly into Groves-2 Forge, a planned isotope production and processing pilot focused initially on lutetium-177, a medical isotope used in targeted cancer treatments. More broadly, it gives Oklo a team that has actually sited, built, authorized, and operated a nuclear facility from scratch.
+
+## Vertical progress in Idaho
+
+While Groves-1 runs in Texas, Oklo's flagship 75-megawatt-electric fast reactor — Aurora-INL at Idaho National Laboratory — has moved into structural build. Reactor-area excavation is complete, safety-related rebar is going in, and structural steel erection began in early November.
+
+Aurora-INL is advancing under the DOE's five-step regulatory pathway. The agency approved Oklo's Preliminary Documented Safety Analysis in June, a milestone comparable to an NRC construction permit that lets safety-related construction and procurement proceed. Two major authorization gates remain before startup — the Documented Safety Analysis and a final readiness review — and Oklo plans to install major reactor components at the site within the next 12 months. Its first core is already backed by five metric tons of HALEU recovered from Experimental Breeder Reactor II fuel allocated by the DOE.
+
+## Locking in domestic fuel and heavy steel
+
+First-of-a-kind reactors can rely on government-allocated fuel and custom procurement. A fleet cannot. Two agreements announced in November address the bottlenecks that will matter most in the 2030s.
+
+First, on November 11 and 12, Oklo signed multi-year definitive contracts with Centrus Energy for high-assay low-enriched uranium (HALEU) from Centrus's American Centrifuge Plant in Piketon, Ohio. Deliveries are scheduled to begin in 2029, with enough fuel to support up to five Aurora powerhouses for multiple years — covering the first phase of Oklo's planned 1.2-gigawatt Ohio campus, future Aurora deployments, and later refueling of Aurora-INL. A November 17 SEC filing details $35 million in aggregate prepayments under the November 11 agreement to help Centrus expand domestic enrichment capacity, with take-or-pay commitments spanning 2029 through 2031.
+
+Second, on November 6, Oklo announced a strategic manufacturing agreement with U.S. Forged Rings to reserve production capacity at a planned 2,000-acre industrial campus in Hertford County, North Carolina. The reservation covers large stainless-steel components — reactor vessels, lids, and support structures — equivalent to 27 Aurora modules from 2030 through 2035, with options to expand. Heavy nuclear forgings have long been sourced overseas; reserving domestic capacity four years ahead of initial 2030 deliveries is a practical hedge against supply-chain congestion.
+
+## The runway to execute
+
+Building reactors, fuel lines, and supplier capacity simultaneously is expensive, and Oklo's third-quarter filing reflects that reality. The company reported $1.86 million in quarterly revenue and a $41.7 million net loss ($123.3 million for the first nine months of 2026) as R&D and construction spending ramped.
+
+The counterweight is liquidity. Oklo ended the third quarter with $3.1 billion in cash, cash equivalents, and marketable debt securities. That cushion does not guarantee every schedule will hold — Aurora-INL still has to clear its remaining DOE safety gates, commercial Ohio deployments still require NRC licensing, and U.S. Forged Rings still has to build and qualify its North Carolina campus.
+
+What November proved is that Oklo is not waiting for perfection before doing the hard industrial work. A live test reactor in Texas, rising steel in Idaho, prepaid American enrichment in Ohio, and reserved forging capacity in North Carolina add up to something rare in advanced nuclear: a developer building the supply chain and the operating muscle at the same time.
+
+Sources: Oklo Inc., "Oklo's Groves-1 to Begin Research and Demonstration Phase after being Cleared by U.S. Department of Energy for Unrestricted Operations" (November 11, 2026), https://investor.oklo.com/news/news-details/2026/Oklos-Groves-1-to-Begin-Research-and-Demonstration-Phase-after-being-Cleared-by-U-S--Department-of-Energy-for-Unrestricted-Operations/default.aspx; Oklo Inc., "Oklo, Centrus Secure Fuel Supply for Aurora Powerhouse Deployment in Ohio" (November 12, 2026), https://investor.oklo.com/news/news-details/2026/Oklo-Centrus-Secure-Fuel-Supply-for-Aurora-Powerhouse-Deployment-in-Ohio/default.aspx; Oklo Inc., Form 8-K (filed November 17, 2026), https://www.sec.gov/Archives/edgar/data/1849056/000184905626000055/oklo-20261111.htm; Oklo Inc., "Oklo, U.S. Forged Rings Partner to Advance Domestic Manufacturing for Future Aurora Powerhouse Deployments" (November 6, 2026), https://oklo.com/newsroom/oklo-u-s-forged-rings-partner-to-advance-domestic-manufacturing-for-future-aurora-powerhouse-dep; Oklo Inc., Form 10-Q for the period ended September 30, 2026 (filed November 6, 2026), https://www.sec.gov/Archives/edgar/data/1849056/000162828026071319/oklo-20260930.htm; American Nuclear Society, "Oklo roundup: Groves-1 plans, Centrus contract, Aurora concrete" (November 16, 2026), https://www.ans.org/news/2026-11-16/article-8581/oklo-roundup-groves1-plans-centrus-contract-aurora-concrete/.`,
+    tags: ["news", "Oklo", "advanced reactors", "HALEU", "manufacturing"],
+  },
+  {
     id: "9",
     title: "Clinch River Opens the Door to America's First Commercial SMR",
     author: "Editorial Team",

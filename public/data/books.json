@@ -1,109 +1,441 @@
 {
   "meta": {
     "title": "Nuclear Energy Reading List",
-    "generated_at": "2026-09-08T00:00:00+00:00",
+    "generated_at": "2026-11-28T20:08:00+00:00",
     "curator": "Atom Beacon"
   },
   "books": [
     {
       "rank": 1,
-      "title": "The Power to Save the World",
+      "title": "Power to Save the World",
       "subtitle": "The Truth About Nuclear Energy",
       "authors": "Gwyneth Cravens",
       "year": 2007,
       "publisher": "Alfred A. Knopf",
-      "link": "",
-      "summary": "Cravens begins as a journalist skeptical of nuclear power and sets out to investigate whether the technology deserves its dangerous reputation. Along the way, she explores reactor safety, radiation, nuclear waste, accidents, energy demand, and climate change through conversations with scientists, engineers, and nuclear professionals. The book's greatest strength is that it approaches nuclear energy from the perspective of an intelligent outsider rather than an industry insider, making it particularly effective for readers who are curious about nuclear power but haven't yet formed a strong opinion.",
-      "why_read": "One of the best starting points for understanding the arguments surrounding nuclear energy without needing a technical background. It is especially valuable for readers coming from an environmental or climate perspective.",
+      "link": "https://search.worldcat.org/title/Power-to-save-the-world-%3A-the-truth-about-nuclear-energy/oclc/137325018",
+      "summary": "A former opponent of nuclear power, Cravens investigates the technology with the guidance of nuclear scientist Rip Anderson. Her journey examines radiation, the fuel cycle, reactor safety, waste disposal and the environmental consequences of electricity production. The personal narrative connects scientific explanations with the questions that often concern skeptical members of the public.",
+      "why_read": "An excellent starting point for readers who want to understand nuclear power through the experience of someone who reconsidered her own opposition.",
       "ratings": {
-        "nuclear_support": { "score": 9, "description": "Strongly supportive" },
-        "ease_of_reading": { "score": 9, "description": "Very accessible" },
-        "historical_importance": { "score": 9, "description": "Highly influential in popular nuclear-energy literature" }
+        "nuclear_support": {
+          "score": 9,
+          "description": "Very strongly supportive"
+        },
+        "ease_of_reading": {
+          "score": 9,
+          "description": "Very accessible"
+        },
+        "historical_importance": {
+          "score": 9,
+          "description": "Highly influential in popular nuclear-energy literature"
+        }
       },
       "first_read": true,
-      "best_for": ["General readers", "Environmentalists", "Climate-conscious readers", "Nuclear newcomers"],
-      "what_youll_learn": ["Reactor safety", "Radiation", "Nuclear waste", "Energy policy", "Climate change", "Public perception", "Risk"],
-      "cross_references": ["Climate & Environment", "Radiation & Risk", "Nuclear Safety", "Nuclear Policy"]
+      "best_for": [
+        "General readers",
+        "Environmentalists",
+        "Climate-conscious readers",
+        "Nuclear newcomers"
+      ],
+      "what_youll_learn": [
+        "Reactor safety",
+        "Radiation",
+        "Nuclear waste",
+        "Energy policy",
+        "Climate change",
+        "Public perception"
+      ],
+      "cross_references": [
+        "Climate & Environment",
+        "Radiation & Risk",
+        "Nuclear Safety",
+        "Nuclear Policy"
+      ]
     },
     {
       "rank": 2,
-      "title": "The Making of the Atomic Bomb",
-      "subtitle": "",
-      "authors": "Richard Rhodes",
-      "year": 1986,
-      "publisher": "Simon & Schuster",
-      "link": "",
-      "summary": "Rhodes tells the story of how twentieth-century physics moved from the discovery of the atomic nucleus to the first chain reaction and, ultimately, to weapons. It is a sweeping narrative history that introduces the scientists, the laboratories, and the political pressures that shaped the atomic age. Although the focus is weapons rather than power plants, the book explains fission, criticality, and reactor physics with unusual clarity, and it provides the historical backdrop that still shapes how the public thinks about anything nuclear.",
-      "why_read": "The definitive history of the atomic age, and the single best explanation of where nuclear science came from and why it still carries so much cultural weight.",
+      "title": "Going Nuclear",
+      "subtitle": "How the Atom Will Save the World",
+      "authors": "Tim Gregory",
+      "year": 2025,
+      "publisher": "Pegasus Books",
+      "link": "https://www.simonandschuster.com/books/Going-Nuclear/Tim-Gregory/9781639369409",
+      "summary": "Nuclear chemist Tim Gregory argues that atomic energy can help meet growing electricity demand while reducing carbon emissions. He connects the science of the atom to practical questions about industrial development, environmental protection and energy policy, and explores applications beyond electricity, including medicine and space exploration. His vision is explicitly optimistic about the technology.",
+      "why_read": "A contemporary introduction to the case for nuclear energy and its wider scientific applications.",
       "ratings": {
-        "nuclear_support": { "score": 6, "description": "Neutral and historical rather than advocacy" },
-        "ease_of_reading": { "score": 7, "description": "Long but beautifully written" },
-        "historical_importance": { "score": 10, "description": "Pulitzer Prize winner and the standard reference" }
+        "nuclear_support": {
+          "score": 9,
+          "description": "Very strongly supportive"
+        },
+        "ease_of_reading": {
+          "score": 8,
+          "description": "Very approachable"
+        },
+        "historical_importance": {
+          "score": 5,
+          "description": "Recent contribution; long-term influence not yet established"
+        }
       },
-      "first_read": false,
-      "best_for": ["History readers", "Students", "Science enthusiasts"],
-      "what_youll_learn": ["Discovery of fission", "Chain reactions", "Manhattan Project", "Reactor physics origins", "Scientific ethics"],
-      "cross_references": ["Nuclear History", "Nuclear Science", "Nonproliferation"]
+      "first_read": true,
+      "best_for": [
+        "General readers",
+        "Climate-conscious readers",
+        "Science enthusiasts"
+      ],
+      "what_youll_learn": [
+        "Decarbonization",
+        "Nuclear science",
+        "Energy demand",
+        "Nuclear medicine",
+        "Space exploration"
+      ],
+      "cross_references": [
+        "Climate & Environment",
+        "Reactor Technology",
+        "Nuclear Policy"
+      ]
     },
     {
       "rank": 3,
-      "title": "A Bright Future",
-      "subtitle": "How Some Countries Have Solved Climate Change and the Rest Can Follow",
-      "authors": "Joshua S. Goldstein and Staffan A. Qvist",
-      "year": 2019,
-      "publisher": "PublicAffairs",
-      "link": "",
-      "summary": "Goldstein and Qvist look at countries such as Sweden and France that decarbonized large portions of their electricity supply quickly, and ask what the rest of the world can learn from them. The book combines national case studies with straightforward explanations of grid reliability, build rates, and cost. It treats nuclear as one strong tool alongside hydro, wind, and solar, and it is refreshingly practical about how much energy modern societies actually need.",
-      "why_read": "Short, clear, and evidence-driven — the best book for readers who care most about how quickly clean energy can actually be built.",
+      "title": "Atomic Awakening",
+      "subtitle": "A New Look at the History and Future of Nuclear Power",
+      "authors": "James Mahaffey",
+      "year": 2009,
+      "publisher": "Pegasus Books",
+      "link": "https://www.simonandschuster.com/books/Atomic-Awakening/James-Mahaffey/9781605980409",
+      "summary": "Mahaffey follows nuclear science from early discoveries through the development of practical reactors and commercial electricity generation. He connects the physics to the people, experiments and institutional decisions that shaped the industry, explaining both the promise of atomic power and the obstacles encountered during its development. The historical approach makes technical concepts easier to understand in context.",
+      "why_read": "Read this to understand how nuclear power developed and why today’s reactors look the way they do.",
       "ratings": {
-        "nuclear_support": { "score": 9, "description": "Supportive within a broad clean-energy mix" },
-        "ease_of_reading": { "score": 10, "description": "Concise and plainly written" },
-        "historical_importance": { "score": 7, "description": "Widely cited in modern energy debates" }
+        "nuclear_support": {
+          "score": 8,
+          "description": "Strongly supportive"
+        },
+        "ease_of_reading": {
+          "score": 7,
+          "description": "Easy reading with some technical detail"
+        },
+        "historical_importance": {
+          "score": 7,
+          "description": "Established popular history of nuclear technology"
+        }
       },
       "first_read": true,
-      "best_for": ["Climate-conscious readers", "Policy readers", "General readers"],
-      "what_youll_learn": ["Decarbonization case studies", "Grid reliability", "Build rates", "Energy costs", "Policy design"],
-      "cross_references": ["Climate & Environment", "Nuclear Policy", "Energy Economics"]
+      "best_for": [
+        "General readers",
+        "History enthusiasts",
+        "Science enthusiasts"
+      ],
+      "what_youll_learn": [
+        "Nuclear history",
+        "Fission",
+        "Reactor development",
+        "Commercial nuclear power"
+      ],
+      "cross_references": [
+        "History of Nuclear Energy",
+        "Reactor Technology",
+        "Nuclear Policy"
+      ]
     },
     {
       "rank": 4,
-      "title": "Nuclear 2.0",
-      "subtitle": "Why a Green Future Needs Nuclear Power",
-      "authors": "Mark Lynas",
-      "year": 2013,
-      "publisher": "UIT Cambridge",
-      "link": "",
-      "summary": "Lynas, a longtime environmental campaigner, walks readers through the numbers behind global energy demand and argues that hydro, wind, solar, and nuclear all need to grow together to meet it. The book is brief and data-heavy, leaning on projections of electricity demand and land use. Its value is in the arithmetic: it shows what scale really means when the world adds billions of people and enormous new electrical loads.",
-      "why_read": "A quick, numbers-first read that reframes the energy conversation around scale rather than slogans.",
+      "title": "The Case for Nukes",
+      "subtitle": "How We Can Beat Global Warming and Create a Free, Open, and Magnificent Future",
+      "authors": "Robert Zubrin",
+      "year": 2023,
+      "publisher": "Polaris Books",
+      "link": "https://archive.theobjectivestandard.com/2023/04/the-case-for-nukes-how-we-can-beat-global-warming-and-create-a-free-open-and-magnificent-future-by-robert-zubrin/",
+      "summary": "Zubrin presents an argument for expanding nuclear energy to support prosperity and address climate change. He combines explanations of nuclear physics and power production with criticism of regulatory and political barriers, and discusses future technologies including fusion. The book is a work of advocacy rather than a neutral survey, and some of its scientific passages require careful reading.",
+      "why_read": "A wide-ranging argument for nuclear expansion that connects energy abundance to human development.",
       "ratings": {
-        "nuclear_support": { "score": 9, "description": "Supportive, from an environmentalist perspective" },
-        "ease_of_reading": { "score": 9, "description": "Very short and direct" },
-        "historical_importance": { "score": 6, "description": "Notable marker of the pro-nuclear environmental shift" }
+        "nuclear_support": {
+          "score": 10,
+          "description": "Enthusiastic advocacy"
+        },
+        "ease_of_reading": {
+          "score": 7,
+          "description": "Easy reading with some technical detail"
+        },
+        "historical_importance": {
+          "score": 6,
+          "description": "Notable modern advocacy work; enduring influence still developing"
+        }
       },
-      "first_read": false,
-      "best_for": ["Environmentalists", "General readers", "Debaters"],
-      "what_youll_learn": ["Energy demand growth", "Land use", "Emissions math", "Technology mix"],
-      "cross_references": ["Climate & Environment", "Energy Economics", "Nuclear Policy"]
+      "first_read": true,
+      "best_for": [
+        "General readers",
+        "Energy policy readers",
+        "Science enthusiasts"
+      ],
+      "what_youll_learn": [
+        "Nuclear fission",
+        "Fusion",
+        "Climate change",
+        "Energy abundance",
+        "Regulation"
+      ],
+      "cross_references": [
+        "Climate & Environment",
+        "Reactor Technology",
+        "Nuclear Policy"
+      ]
     },
     {
       "rank": 5,
-      "title": "Sustainable Energy — Without the Hot Air",
+      "title": "How to Drive a Nuclear Reactor",
       "subtitle": "",
-      "authors": "David J. C. MacKay",
-      "year": 2008,
-      "publisher": "UIT Cambridge",
-      "link": "",
-      "summary": "MacKay, a Cambridge physicist, set out to answer a simple question: do the numbers add up? He converts every energy source and every form of consumption into the same units and compares them side by side, from wind farms and solar panels to nuclear plants and gas heating. The tone is calm and non-partisan, and the whole book is a lesson in thinking quantitatively about energy rather than emotionally.",
-      "why_read": "The best training a general reader can get in evaluating any energy claim for themselves.",
+      "authors": "Colin Tucker",
+      "year": 2020,
+      "publisher": "Springer",
+      "link": "https://link.springer.com/book/10.1007/978-3-030-33876-3",
+      "summary": "Tucker explains how a nuclear power station functions by following the perspective of a person learning about reactor operation. The book introduces the physics of chain reactions, heat removal, electricity production and the safety systems that keep a plant within its operating limits. It focuses particularly on pressurized water reactors while also discussing other designs and potential failures.",
+      "why_read": "An unusually accessible explanation of what actually happens inside a nuclear power station, without requiring engineering training.",
       "ratings": {
-        "nuclear_support": { "score": 7, "description": "Even-handed; treats nuclear as a serious option" },
-        "ease_of_reading": { "score": 8, "description": "Clear, with light arithmetic" },
-        "historical_importance": { "score": 9, "description": "A modern classic of energy literacy" }
+        "nuclear_support": {
+          "score": 8,
+          "description": "Strongly supportive"
+        },
+        "ease_of_reading": {
+          "score": 8,
+          "description": "Very approachable"
+        },
+        "historical_importance": {
+          "score": 6,
+          "description": "Notable modern popular-science introduction to reactor operation"
+        }
       },
       "first_read": true,
-      "best_for": ["Students", "Engineers", "General readers", "Teachers"],
-      "what_youll_learn": ["Energy units", "Comparing sources", "Consumption math", "Land and resource needs", "Grid basics"],
-      "cross_references": ["Energy Economics", "Climate & Environment", "Nuclear Science"]
+      "best_for": [
+        "General readers",
+        "Science enthusiasts",
+        "Nuclear newcomers"
+      ],
+      "what_youll_learn": [
+        "Reactor physics",
+        "Pressurized water reactors",
+        "Electricity generation",
+        "Reactor safety",
+        "Reactor design"
+      ],
+      "cross_references": [
+        "Reactor Technology",
+        "Nuclear Safety",
+        "Radiation & Risk"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Atomic Adventures",
+      "subtitle": "Secret Islands, Forgotten N-Rays, and Isotopic Murder: A Journey into the Wild World of Nuclear Science",
+      "authors": "James Mahaffey",
+      "year": 2017,
+      "publisher": "Pegasus Books",
+      "link": "https://www.simonandschuster.com/books/Atomic-Adventures/James-Mahaffey/9781681777856",
+      "summary": "Mahaffey explores unusual episodes in atomic research, including abandoned reactor projects, nuclear propulsion and controversial fusion experiments. His stories illuminate the difference between imaginative scientific proposals and technologies that actually work. The book ranges beyond civilian power into the broader history of nuclear science, making it a companion to more focused introductions.",
+      "why_read": "Ideal for readers who enjoy scientific mysteries, unconventional inventions and the lessons of failed experiments.",
+      "ratings": {
+        "nuclear_support": {
+          "score": 8,
+          "description": "Strongly supportive"
+        },
+        "ease_of_reading": {
+          "score": 8,
+          "description": "Very approachable"
+        },
+        "historical_importance": {
+          "score": 7,
+          "description": "Recognized popular account of lesser-known nuclear research"
+        }
+      },
+      "first_read": true,
+      "best_for": [
+        "Science enthusiasts",
+        "History enthusiasts",
+        "General readers"
+      ],
+      "what_youll_learn": [
+        "Experimental reactors",
+        "Nuclear propulsion",
+        "Fusion research",
+        "Scientific failures",
+        "Atomic history"
+      ],
+      "cross_references": [
+        "History of Nuclear Energy",
+        "Reactor Technology",
+        "Radiation & Risk"
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "Midnight in Chernobyl",
+      "subtitle": "The Untold Story of the World's Greatest Nuclear Disaster",
+      "authors": "Adam Higginbotham",
+      "year": 2019,
+      "publisher": "Simon & Schuster",
+      "link": "https://www.simonandschuster.com/books/Midnight-in-Chernobyl/Adam-Higginbotham/9781501134630",
+      "summary": "Higginbotham reconstructs the Chernobyl disaster through the experiences of plant personnel, officials, emergency responders and affected communities. He explains the intersection of reactor design, institutional secrecy and Soviet political culture, as well as the consequences of the accident. The narrative is investigative history, not an argument for or against nuclear power as a whole.",
+      "why_read": "A compelling account of why engineering safeguards, institutional honesty and a strong safety culture matter.",
+      "ratings": {
+        "nuclear_support": {
+          "score": 5,
+          "description": "Neutral or not primarily an advocacy work"
+        },
+        "ease_of_reading": {
+          "score": 8,
+          "description": "Very approachable"
+        },
+        "historical_importance": {
+          "score": 9,
+          "description": "Acclaimed and widely recognized modern history of Chernobyl"
+        }
+      },
+      "first_read": true,
+      "best_for": [
+        "General readers",
+        "History enthusiasts",
+        "Nuclear safety readers"
+      ],
+      "what_youll_learn": [
+        "Chernobyl",
+        "RBMK reactor design",
+        "Safety culture",
+        "Emergency response",
+        "Institutional accountability"
+      ],
+      "cross_references": [
+        "Nuclear Safety",
+        "Radiation & Risk",
+        "History of Nuclear Energy"
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "Whole Earth Discipline",
+      "subtitle": "An Ecopragmatist Manifesto",
+      "authors": "Stewart Brand",
+      "year": 2009,
+      "publisher": "Viking",
+      "link": "https://books.google.com/books/about/Whole_Earth_Discipline.html?id=1tTtAAAAMAAJ",
+      "summary": "Brand challenges established environmental thinking by making the case for nuclear electricity, urban density and agricultural biotechnology, among other approaches to environmental protection. His discussion of nuclear power illustrates how an environmentalist can reconsider earlier assumptions when confronted with climate and land-use constraints. Nuclear energy is one major theme within a broader environmental manifesto, not the exclusive subject.",
+      "why_read": "Useful for understanding the intellectual shift toward pro-nuclear environmentalism and its relationship to other environmental priorities.",
+      "ratings": {
+        "nuclear_support": {
+          "score": 8,
+          "description": "Strongly supportive"
+        },
+        "ease_of_reading": {
+          "score": 8,
+          "description": "Very approachable"
+        },
+        "historical_importance": {
+          "score": 9,
+          "description": "Prominent contribution to ecopragmatist environmental thinking"
+        }
+      },
+      "first_read": true,
+      "best_for": [
+        "Environmentalists",
+        "Climate-conscious readers",
+        "General readers"
+      ],
+      "what_youll_learn": [
+        "Nuclear environmentalism",
+        "Climate change",
+        "Land use",
+        "Urbanization",
+        "Environmental tradeoffs"
+      ],
+      "cross_references": [
+        "Climate & Environment",
+        "Nuclear Policy",
+        "Radiation & Risk"
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "Shorting the Grid",
+      "subtitle": "The Hidden Fragility of Our Electric Grid",
+      "authors": "Meredith Angwin",
+      "year": 2020,
+      "publisher": "Carnot Communications",
+      "link": "https://books.google.com/books/about/Shorting_the_Grid.html?id=Ca4FzgEACAAJ",
+      "summary": "Angwin examines how electricity markets, regulatory arrangements and planning decisions affect the reliability of the electric grid. She explains why dependable generating capacity matters and why market incentives can undermine long-term reliability. Nuclear generation is relevant to these arguments, but the book principally concerns the wider electricity system rather than reactor technology.",
+      "why_read": "Read this to understand the market and reliability context in which nuclear power plants must operate.",
+      "ratings": {
+        "nuclear_support": {
+          "score": 7,
+          "description": "Clearly supportive"
+        },
+        "ease_of_reading": {
+          "score": 8,
+          "description": "Very approachable"
+        },
+        "historical_importance": {
+          "score": 7,
+          "description": "Notable accessible treatment of electricity-market reliability"
+        }
+      },
+      "first_read": false,
+      "best_for": [
+        "Energy policy readers",
+        "General readers",
+        "Electricity consumers"
+      ],
+      "what_youll_learn": [
+        "Grid reliability",
+        "Electricity markets",
+        "Capacity planning",
+        "Regulation",
+        "Dispatchable generation"
+      ],
+      "cross_references": [
+        "Nuclear Policy",
+        "Economics & Public Policy",
+        "Climate & Environment"
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "The Walt Disney Story of Our Friend the Atom",
+      "subtitle": "",
+      "authors": "Heinz Haber",
+      "year": 1956,
+      "publisher": "Simon and Schuster",
+      "link": "https://books.google.com/books?id=j5Qhc8A5KRoC",
+      "summary": "Produced with Walt Disney Productions, this illustrated introduction explains atomic science and the peaceful possibilities of nuclear energy through accessible imagery and storytelling. It captures the enthusiasm of the mid-twentieth-century atomic age, when society was imagining new uses for nuclear science. Its optimistic outlook and dated scientific and policy context make it especially valuable as a historical artifact rather than a current guide to safety or waste management.",
+      "why_read": "A visually engaging introduction for younger readers and a fascinating window into the early public promotion of peaceful atomic energy.",
+      "ratings": {
+        "nuclear_support": {
+          "score": 9,
+          "description": "Very strongly supportive"
+        },
+        "ease_of_reading": {
+          "score": 10,
+          "description": "Extremely approachable, including younger readers"
+        },
+        "historical_importance": {
+          "score": 9,
+          "description": "Prominent historical example of public atomic-energy education"
+        }
+      },
+      "first_read": false,
+      "best_for": [
+        "Young readers",
+        "Families",
+        "History enthusiasts",
+        "Nuclear newcomers"
+      ],
+      "what_youll_learn": [
+        "Atomic structure",
+        "Nuclear energy",
+        "Peaceful uses of the atom",
+        "Atomic-age history"
+      ],
+      "cross_references": [
+        "History of Nuclear Energy",
+        "Reactor Technology",
+        "General Introductions"
+      ]
     }
   ]
 }
